@@ -1,0 +1,9582 @@
+[
+  {
+    "sno": 1,
+    "roll_no": "1131589",
+    "name": "ANUJ AGNIHOTRI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 867,
+    "pt_marks": 204,
+    "f_total": 1071
+  },
+  {
+    "sno": 2,
+    "roll_no": "4000040",
+    "name": "RAJESHWARI SUVE M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 865,
+    "pt_marks": 202,
+    "f_total": 1067
+  },
+  {
+    "sno": 3,
+    "roll_no": "3512521",
+    "name": "AKANSH DHULL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 864,
+    "pt_marks": 193,
+    "f_total": 1057
+  },
+  {
+    "sno": 4,
+    "roll_no": "0834732",
+    "name": "RAGHAV JHUNJHUNWALA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 847,
+    "pt_marks": 195,
+    "f_total": 1042
+  },
+  {
+    "sno": 5,
+    "roll_no": "0409847",
+    "name": "ISHAN BHATNAGAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 215,
+    "f_total": 1038
+  },
+  {
+    "sno": 6,
+    "roll_no": "6410067",
+    "name": "ZINNIA AURORA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 822,
+    "pt_marks": 215,
+    "f_total": 1037
+  },
+  {
+    "sno": 7,
+    "roll_no": "0818306",
+    "name": "A R RAJAH MOHAIDEEN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 834,
+    "pt_marks": 201,
+    "f_total": 1035
+  },
+  {
+    "sno": 8,
+    "roll_no": "0843487",
+    "name": "PAKSHAL SECRETRY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 837,
+    "pt_marks": 198,
+    "f_total": 1035
+  },
+  {
+    "sno": 9,
+    "roll_no": "0831647",
+    "name": "ASTHA JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 835,
+    "pt_marks": 198,
+    "f_total": 1033
+  },
+  {
+    "sno": 10,
+    "roll_no": "1523945",
+    "name": "UJJWAL PRIYANK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 846,
+    "pt_marks": 187,
+    "f_total": 1033
+  },
+  {
+    "sno": 11,
+    "roll_no": "1512091",
+    "name": "YASHASWI RAJ VARDHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 209,
+    "f_total": 1032
+  },
+  {
+    "sno": 12,
+    "roll_no": "0840280",
+    "name": "AKSHIT BHARDWAJ",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 841,
+    "pt_marks": 190,
+    "f_total": 1031
+  },
+  {
+    "sno": 13,
+    "roll_no": "7813999",
+    "name": "ANANYA SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 822,
+    "pt_marks": 206,
+    "f_total": 1028
+  },
+  {
+    "sno": 14,
+    "roll_no": "5402316",
+    "name": "SURABHI YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 862,
+    "pt_marks": 165,
+    "f_total": 1027
+  },
+  {
+    "sno": 15,
+    "roll_no": "3507500",
+    "name": "SIMRANDEEP KAUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 825,
+    "pt_marks": 201,
+    "f_total": 1026
+  },
+  {
+    "sno": 16,
+    "roll_no": "0867445",
+    "name": "MONIKA SRIVASTAVA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 819,
+    "pt_marks": 206,
+    "f_total": 1025
+  },
+  {
+    "sno": 17,
+    "roll_no": "0829589",
+    "name": "CHITWAN JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 850,
+    "pt_marks": 175,
+    "f_total": 1025
+  },
+  {
+    "sno": 18,
+    "roll_no": "5604518",
+    "name": "SRUTHII R",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 825,
+    "pt_marks": 200,
+    "f_total": 1025
+  },
+  {
+    "sno": 19,
+    "roll_no": "0105602",
+    "name": "NISAR DISHANT AMRUTLAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 815,
+    "pt_marks": 209,
+    "f_total": 1024
+  },
+  {
+    "sno": 20,
+    "roll_no": "6630448",
+    "name": "RAVI RAAZ",
+    "comm": "EWS",
+    "pwbd": "PwBD-2",
+    "w_total": 823,
+    "pt_marks": 201,
+    "f_total": 1024
+  },
+  {
+    "sno": 21,
+    "roll_no": "5810539",
+    "name": "SHUBHAM SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 837,
+    "pt_marks": 187,
+    "f_total": 1024
+  },
+  {
+    "sno": 22,
+    "roll_no": "0865516",
+    "name": "GEETIKA ARORA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 831,
+    "pt_marks": 192,
+    "f_total": 1023
+  },
+  {
+    "sno": 23,
+    "roll_no": "1018309",
+    "name": "JEENU SRI JASWANTH CHANDRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 832,
+    "pt_marks": 191,
+    "f_total": 1023
+  },
+  {
+    "sno": 24,
+    "roll_no": "6409132",
+    "name": "IFRA SHAMS ANSARI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 813,
+    "pt_marks": 209,
+    "f_total": 1022
+  },
+  {
+    "sno": 25,
+    "roll_no": "3522397",
+    "name": "BHAVIKA CHOPRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 829,
+    "pt_marks": 193,
+    "f_total": 1022
+  },
+  {
+    "sno": 26,
+    "roll_no": "6005804",
+    "name": "ISHITA SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 215,
+    "f_total": 1021
+  },
+  {
+    "sno": 27,
+    "roll_no": "0817184",
+    "name": "VIKAS",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 831,
+    "pt_marks": 190,
+    "f_total": 1021
+  },
+  {
+    "sno": 28,
+    "roll_no": "0840852",
+    "name": "PRACHI HONEY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 820,
+    "pt_marks": 201,
+    "f_total": 1021
+  },
+  {
+    "sno": 29,
+    "roll_no": "0806993",
+    "name": "NABIYA PARVEZ",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 835,
+    "pt_marks": 185,
+    "f_total": 1020
+  },
+  {
+    "sno": 30,
+    "roll_no": "5913396",
+    "name": "NIKITA VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 830,
+    "pt_marks": 190,
+    "f_total": 1020
+  },
+  {
+    "sno": 31,
+    "roll_no": "6309170",
+    "name": "ARYAN YADAV",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 855,
+    "pt_marks": 165,
+    "f_total": 1020
+  },
+  {
+    "sno": 32,
+    "roll_no": "0830156",
+    "name": "UTKARSH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 852,
+    "pt_marks": 167,
+    "f_total": 1019
+  },
+  {
+    "sno": 33,
+    "roll_no": "0860949",
+    "name": "MAYANK PUROHIT",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 829,
+    "pt_marks": 190,
+    "f_total": 1019
+  },
+  {
+    "sno": 34,
+    "roll_no": "0825270",
+    "name": "NANCY SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 853,
+    "pt_marks": 165,
+    "f_total": 1018
+  },
+  {
+    "sno": 35,
+    "roll_no": "4901620",
+    "name": "VAIBHAVI AGRAWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 195,
+    "f_total": 1018
+  },
+  {
+    "sno": 36,
+    "roll_no": "0511696",
+    "name": "DEEPALI MAHTO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 817,
+    "pt_marks": 200,
+    "f_total": 1017
+  },
+  {
+    "sno": 37,
+    "roll_no": "1133234",
+    "name": "SAKSHI JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 201,
+    "f_total": 1017
+  },
+  {
+    "sno": 38,
+    "roll_no": "0841044",
+    "name": "DEEPANSHU JINDAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 818,
+    "pt_marks": 198,
+    "f_total": 1016
+  },
+  {
+    "sno": 39,
+    "roll_no": "0823924",
+    "name": "ROHIN KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 851,
+    "pt_marks": 165,
+    "f_total": 1016
+  },
+  {
+    "sno": 40,
+    "roll_no": "0602709",
+    "name": "DIKSHA RAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 840,
+    "pt_marks": 175,
+    "f_total": 1015
+  },
+  {
+    "sno": 41,
+    "roll_no": "4119928",
+    "name": "SUDIPA DUTTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 825,
+    "pt_marks": 190,
+    "f_total": 1015
+  },
+  {
+    "sno": 42,
+    "roll_no": "5900853",
+    "name": "APURVA VERMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 818,
+    "pt_marks": 197,
+    "f_total": 1015
+  },
+  {
+    "sno": 43,
+    "roll_no": "0410805",
+    "name": "RUPAL JAISWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 198,
+    "f_total": 1014
+  },
+  {
+    "sno": 44,
+    "roll_no": "0846988",
+    "name": "DEEKSHA CHOURASIYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 198,
+    "f_total": 1014
+  },
+  {
+    "sno": 45,
+    "roll_no": "0822123",
+    "name": "PRIYA SINGH CHAUHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 191,
+    "f_total": 1014
+  },
+  {
+    "sno": 46,
+    "roll_no": "5409516",
+    "name": "SHAMBHAVI TIWARI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 190,
+    "f_total": 1013
+  },
+  {
+    "sno": 47,
+    "roll_no": "5816036",
+    "name": "PREETI CHAUHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 843,
+    "pt_marks": 170,
+    "f_total": 1013
+  },
+  {
+    "sno": 48,
+    "roll_no": "0824095",
+    "name": "ANIKET RANJAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 829,
+    "pt_marks": 184,
+    "f_total": 1013
+  },
+  {
+    "sno": 49,
+    "roll_no": "6317961",
+    "name": "TARUN KUMAR YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 846,
+    "pt_marks": 167,
+    "f_total": 1013
+  },
+  {
+    "sno": 50,
+    "roll_no": "0859643",
+    "name": "ISHITWA ANAND",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 215,
+    "f_total": 1011
+  },
+  {
+    "sno": 51,
+    "roll_no": "3500903",
+    "name": "RASNEET KAUR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 811,
+    "pt_marks": 200,
+    "f_total": 1011
+  },
+  {
+    "sno": 52,
+    "roll_no": "0806917",
+    "name": "SHUBHANKAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 195,
+    "f_total": 1011
+  },
+  {
+    "sno": 53,
+    "roll_no": "0309541",
+    "name": "KIRAN KAMATE",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 195,
+    "f_total": 1011
+  },
+  {
+    "sno": 54,
+    "roll_no": "0860283",
+    "name": "PRATEEK MUDGAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 204,
+    "f_total": 1011
+  },
+  {
+    "sno": 55,
+    "roll_no": "1009215",
+    "name": "GUDELLI SRUJANA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 840,
+    "pt_marks": 171,
+    "f_total": 1011
+  },
+  {
+    "sno": 56,
+    "roll_no": "7809725",
+    "name": "SAMIKSHA DWIVEDI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 825,
+    "pt_marks": 185,
+    "f_total": 1010
+  },
+  {
+    "sno": 57,
+    "roll_no": "1904291",
+    "name": "SREEJA J S",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 209,
+    "f_total": 1009
+  },
+  {
+    "sno": 58,
+    "roll_no": "7101577",
+    "name": "MOHIT GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 201,
+    "f_total": 1008
+  },
+  {
+    "sno": 59,
+    "roll_no": "5907903",
+    "name": "PRACHI PANWAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 202,
+    "f_total": 1008
+  },
+  {
+    "sno": 60,
+    "roll_no": "3530449",
+    "name": "ANANYA RANA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 185,
+    "f_total": 1008
+  },
+  {
+    "sno": 61,
+    "roll_no": "6305507",
+    "name": "ALASE HRISHIKESH RAJENDRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 204,
+    "f_total": 1008
+  },
+  {
+    "sno": 62,
+    "roll_no": "4118347",
+    "name": "TEJASWINI SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 225,
+    "f_total": 1007
+  },
+  {
+    "sno": 63,
+    "roll_no": "5810932",
+    "name": "ANIMESH JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 215,
+    "f_total": 1007
+  },
+  {
+    "sno": 64,
+    "roll_no": "6302324",
+    "name": "JAYANT GARG",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 200,
+    "f_total": 1007
+  },
+  {
+    "sno": 65,
+    "roll_no": "3528190",
+    "name": "RAKHI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 817,
+    "pt_marks": 190,
+    "f_total": 1007
+  },
+  {
+    "sno": 66,
+    "roll_no": "1404231",
+    "name": "MINAL NEGI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 822,
+    "pt_marks": 185,
+    "f_total": 1007
+  },
+  {
+    "sno": 67,
+    "roll_no": "6304010",
+    "name": "VISHWAJEET GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 184,
+    "f_total": 1007
+  },
+  {
+    "sno": 68,
+    "roll_no": "1907108",
+    "name": "ADITYA NARAYAN H",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 836,
+    "pt_marks": 171,
+    "f_total": 1007
+  },
+  {
+    "sno": 69,
+    "roll_no": "5915391",
+    "name": "ANUJ PANT",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 826,
+    "pt_marks": 180,
+    "f_total": 1006
+  },
+  {
+    "sno": 70,
+    "roll_no": "1110099",
+    "name": "DEVENDRA LAMBA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 200,
+    "f_total": 1006
+  },
+  {
+    "sno": 71,
+    "roll_no": "3516505",
+    "name": "DEVYANSHI KAURA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 198,
+    "f_total": 1006
+  },
+  {
+    "sno": 72,
+    "roll_no": "6418739",
+    "name": "KANISHAK AGGARWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 813,
+    "pt_marks": 193,
+    "f_total": 1006
+  },
+  {
+    "sno": 73,
+    "roll_no": "1310435",
+    "name": "AAKASH OM TRIVEDI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 201,
+    "f_total": 1006
+  },
+  {
+    "sno": 74,
+    "roll_no": "0827834",
+    "name": "HARSH NEHARA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 851,
+    "pt_marks": 155,
+    "f_total": 1006
+  },
+  {
+    "sno": 75,
+    "roll_no": "5918146",
+    "name": "RAHUL SHEKHAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 830,
+    "pt_marks": 175,
+    "f_total": 1005
+  },
+  {
+    "sno": 76,
+    "roll_no": "7003157",
+    "name": "SUNAWARDEEP SINGH MASOUN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 196,
+    "f_total": 1004
+  },
+  {
+    "sno": 77,
+    "roll_no": "5410719",
+    "name": "DEVANSH GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 200,
+    "f_total": 1004
+  },
+  {
+    "sno": 78,
+    "roll_no": "3511274",
+    "name": "MANSI GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 201,
+    "f_total": 1004
+  },
+  {
+    "sno": 79,
+    "roll_no": "6314383",
+    "name": "PRIYANKA CHOUDHARY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 814,
+    "pt_marks": 190,
+    "f_total": 1004
+  },
+  {
+    "sno": 80,
+    "roll_no": "0825361",
+    "name": "PIYUSH JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 850,
+    "pt_marks": 154,
+    "f_total": 1004
+  },
+  {
+    "sno": 81,
+    "roll_no": "5920060",
+    "name": "HARDIK GARG",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 814,
+    "pt_marks": 190,
+    "f_total": 1004
+  },
+  {
+    "sno": 82,
+    "roll_no": "0304238",
+    "name": "SANDEEP BADAD",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 819,
+    "pt_marks": 185,
+    "f_total": 1004
+  },
+  {
+    "sno": 83,
+    "roll_no": "0845303",
+    "name": "GAURAV CHOPRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 818,
+    "pt_marks": 185,
+    "f_total": 1003
+  },
+  {
+    "sno": 84,
+    "roll_no": "5921754",
+    "name": "SRAJIT KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 210,
+    "f_total": 1003
+  },
+  {
+    "sno": 85,
+    "roll_no": "6305032",
+    "name": "ISHA BARAK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 200,
+    "f_total": 1002
+  },
+  {
+    "sno": 86,
+    "roll_no": "0836117",
+    "name": "PURU DUBEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 209,
+    "f_total": 1002
+  },
+  {
+    "sno": 87,
+    "roll_no": "8601627",
+    "name": "SAYALI BHIKA PAGAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 820,
+    "pt_marks": 182,
+    "f_total": 1002
+  },
+  {
+    "sno": 88,
+    "roll_no": "0803775",
+    "name": "DEEKSHA PATKAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 801,
+    "pt_marks": 201,
+    "f_total": 1002
+  },
+  {
+    "sno": 89,
+    "roll_no": "5806823",
+    "name": "SONALI JHA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 832,
+    "pt_marks": 170,
+    "f_total": 1002
+  },
+  {
+    "sno": 90,
+    "roll_no": "0804592",
+    "name": "MAURVIE TIWARI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 820,
+    "pt_marks": 182,
+    "f_total": 1002
+  },
+  {
+    "sno": 91,
+    "roll_no": "1122291",
+    "name": "TWINKLE ARORA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 215,
+    "f_total": 1001
+  },
+  {
+    "sno": 92,
+    "roll_no": "2620088",
+    "name": "GARIMA SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 195,
+    "f_total": 1001
+  },
+  {
+    "sno": 93,
+    "roll_no": "3508115",
+    "name": "AAKRITI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 212,
+    "f_total": 1001
+  },
+  {
+    "sno": 94,
+    "roll_no": "4600812",
+    "name": "SUYASH DWIVEDI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 212,
+    "f_total": 1001
+  },
+  {
+    "sno": 95,
+    "roll_no": "0807895",
+    "name": "HASSAN KHAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 826,
+    "pt_marks": 175,
+    "f_total": 1001
+  },
+  {
+    "sno": 96,
+    "roll_no": "0820961",
+    "name": "KASHISH KALRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 817,
+    "pt_marks": 184,
+    "f_total": 1001
+  },
+  {
+    "sno": 97,
+    "roll_no": "0820574",
+    "name": "YASHVI JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 830,
+    "pt_marks": 171,
+    "f_total": 1001
+  },
+  {
+    "sno": 98,
+    "roll_no": "0849398",
+    "name": "ADITYA MATHUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 215,
+    "f_total": 1000
+  },
+  {
+    "sno": 99,
+    "roll_no": "5904112",
+    "name": "DEVYANSHI VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 204,
+    "f_total": 1000
+  },
+  {
+    "sno": 100,
+    "roll_no": "1526149",
+    "name": "SATTWIK SATYAKAM DEVTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 813,
+    "pt_marks": 187,
+    "f_total": 1000
+  },
+  {
+    "sno": 101,
+    "roll_no": "1525651",
+    "name": "AKASH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 200,
+    "f_total": 1000
+  },
+  {
+    "sno": 102,
+    "roll_no": "1520724",
+    "name": "ABHISHEK CHAUHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 192,
+    "f_total": 1000
+  },
+  {
+    "sno": 103,
+    "roll_no": "5100391",
+    "name": "BIPUL GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 193,
+    "f_total": 1000
+  },
+  {
+    "sno": 104,
+    "roll_no": "1409644",
+    "name": "ARYAN KUMAR SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 811,
+    "pt_marks": 188,
+    "f_total": 999
+  },
+  {
+    "sno": 105,
+    "roll_no": "1910593",
+    "name": "GOPIKA B",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 201,
+    "f_total": 999
+  },
+  {
+    "sno": 106,
+    "roll_no": "0848874",
+    "name": "GAIKWAD RUTUJA ASHOK",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 819,
+    "pt_marks": 180,
+    "f_total": 999
+  },
+  {
+    "sno": 107,
+    "roll_no": "2611802",
+    "name": "VIMAL KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 830,
+    "pt_marks": 169,
+    "f_total": 999
+  },
+  {
+    "sno": 108,
+    "roll_no": "6309487",
+    "name": "POLAVARAPU DHWANISH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 188,
+    "f_total": 998
+  },
+  {
+    "sno": 109,
+    "roll_no": "1913188",
+    "name": "AJAY R RAJ",
+    "comm": "OBC",
+    "pwbd": "PwBD-2",
+    "w_total": 803,
+    "pt_marks": 195,
+    "f_total": 998
+  },
+  {
+    "sno": 110,
+    "roll_no": "0848458",
+    "name": "SHIVENDRA PANDEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 833,
+    "pt_marks": 165,
+    "f_total": 998
+  },
+  {
+    "sno": 111,
+    "roll_no": "7000524",
+    "name": "NAVNEET KAUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 848,
+    "pt_marks": 150,
+    "f_total": 998
+  },
+  {
+    "sno": 112,
+    "roll_no": "6415115",
+    "name": "GAURI BANSAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 195,
+    "f_total": 997
+  },
+  {
+    "sno": 113,
+    "roll_no": "0807867",
+    "name": "SHIKHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 826,
+    "pt_marks": 171,
+    "f_total": 997
+  },
+  {
+    "sno": 114,
+    "roll_no": "0861014",
+    "name": "SHREYA GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 821,
+    "pt_marks": 176,
+    "f_total": 997
+  },
+  {
+    "sno": 115,
+    "roll_no": "0104161",
+    "name": "CHAUDHARY VIPULBHAI KARMANBHAI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 193,
+    "f_total": 997
+  },
+  {
+    "sno": 116,
+    "roll_no": "5402093",
+    "name": "RISHABH SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 206,
+    "f_total": 997
+  },
+  {
+    "sno": 117,
+    "roll_no": "6310993",
+    "name": "VARUN TOKAS",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 210,
+    "f_total": 997
+  },
+  {
+    "sno": 118,
+    "roll_no": "3502581",
+    "name": "CHIRANSHU TANEJA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 200,
+    "f_total": 997
+  },
+  {
+    "sno": 119,
+    "roll_no": "0805829",
+    "name": "NISHCHAL JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 215,
+    "f_total": 996
+  },
+  {
+    "sno": 120,
+    "roll_no": "1104547",
+    "name": "ANURAG SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 821,
+    "pt_marks": 175,
+    "f_total": 996
+  },
+  {
+    "sno": 121,
+    "roll_no": "0854339",
+    "name": "AMRIT MAHAPATRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 204,
+    "f_total": 995
+  },
+  {
+    "sno": 122,
+    "roll_no": "3517084",
+    "name": "AAKRITI SINGLA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 193,
+    "f_total": 995
+  },
+  {
+    "sno": 123,
+    "roll_no": "8200832",
+    "name": "ATLA THARUN TEJA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 830,
+    "pt_marks": 165,
+    "f_total": 995
+  },
+  {
+    "sno": 124,
+    "roll_no": "0323682",
+    "name": "ARFA USMANI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 215,
+    "f_total": 995
+  },
+  {
+    "sno": 125,
+    "roll_no": "6313714",
+    "name": "SRIGIRIRAJU V P S SAI KRISHNA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 179,
+    "f_total": 995
+  },
+  {
+    "sno": 126,
+    "roll_no": "6600281",
+    "name": "MANSI SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 828,
+    "pt_marks": 167,
+    "f_total": 995
+  },
+  {
+    "sno": 127,
+    "roll_no": "6301148",
+    "name": "MANIKA GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 210,
+    "f_total": 994
+  },
+  {
+    "sno": 128,
+    "roll_no": "0100385",
+    "name": "BHAVESH JAGLAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 215,
+    "f_total": 994
+  },
+  {
+    "sno": 129,
+    "roll_no": "1901998",
+    "name": "VINEETH LOHIDAKSHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 195,
+    "f_total": 994
+  },
+  {
+    "sno": 130,
+    "roll_no": "0101481",
+    "name": "PANKAJ SONI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 801,
+    "pt_marks": 193,
+    "f_total": 994
+  },
+  {
+    "sno": 131,
+    "roll_no": "0814251",
+    "name": "DIMPLE CHOUHAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 198,
+    "f_total": 994
+  },
+  {
+    "sno": 132,
+    "roll_no": "5916118",
+    "name": "RISHABH YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 823,
+    "pt_marks": 170,
+    "f_total": 993
+  },
+  {
+    "sno": 133,
+    "roll_no": "2404360",
+    "name": "SREELAKSHMI V C",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 193,
+    "f_total": 993
+  },
+  {
+    "sno": 134,
+    "roll_no": "0800166",
+    "name": "CALVIN GINMINLIEN ZOU",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 200,
+    "f_total": 992
+  },
+  {
+    "sno": 135,
+    "roll_no": "0607625",
+    "name": "KHAN SAIMA SERAJ AHMED",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 192,
+    "f_total": 992
+  },
+  {
+    "sno": 136,
+    "roll_no": "7002773",
+    "name": "MANPREET KAUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 182,
+    "f_total": 992
+  },
+  {
+    "sno": 137,
+    "roll_no": "5816331",
+    "name": "MANSI DAGAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 193,
+    "f_total": 992
+  },
+  {
+    "sno": 138,
+    "roll_no": "6009132",
+    "name": "PAWAN KUMAR PANDEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 190,
+    "f_total": 992
+  },
+  {
+    "sno": 139,
+    "roll_no": "6210150",
+    "name": "CHAKKA SNEHITH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 185,
+    "f_total": 992
+  },
+  {
+    "sno": 140,
+    "roll_no": "0511248",
+    "name": "ANKITA ANIL PATIL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 205,
+    "f_total": 991
+  },
+  {
+    "sno": 141,
+    "roll_no": "1510947",
+    "name": "RAHUL KUMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 811,
+    "pt_marks": 180,
+    "f_total": 991
+  },
+  {
+    "sno": 142,
+    "roll_no": "0819528",
+    "name": "SHUBHAM KUMAR MAHATO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 204,
+    "f_total": 991
+  },
+  {
+    "sno": 143,
+    "roll_no": "0851524",
+    "name": "AYUSH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 184,
+    "f_total": 991
+  },
+  {
+    "sno": 144,
+    "roll_no": "1103001",
+    "name": "ABHISHEK SINGH",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 197,
+    "f_total": 991
+  },
+  {
+    "sno": 145,
+    "roll_no": "0849879",
+    "name": "SHAGUN KAUSHAL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 812,
+    "pt_marks": 179,
+    "f_total": 991
+  },
+  {
+    "sno": 146,
+    "roll_no": "2200501",
+    "name": "SAURABH SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 218,
+    "f_total": 990
+  },
+  {
+    "sno": 147,
+    "roll_no": "0505456",
+    "name": "SHUBHRA ROY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 185,
+    "f_total": 990
+  },
+  {
+    "sno": 148,
+    "roll_no": "3401167",
+    "name": "SUVAN SHARMA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 185,
+    "f_total": 990
+  },
+  {
+    "sno": 149,
+    "roll_no": "1207041",
+    "name": "VISHNUPRIYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 215,
+    "f_total": 990
+  },
+  {
+    "sno": 150,
+    "roll_no": "8200767",
+    "name": "KOLIPAKA SREE KRISHNA SAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 193,
+    "f_total": 990
+  },
+  {
+    "sno": 151,
+    "roll_no": "5910532",
+    "name": "SAKSHI SAXENA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 208,
+    "f_total": 990
+  },
+  {
+    "sno": 152,
+    "roll_no": "5408874",
+    "name": "DEV DUDEJA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 190,
+    "f_total": 990
+  },
+  {
+    "sno": 153,
+    "roll_no": "1126884",
+    "name": "MADHVENDRA PRATAP SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 185,
+    "f_total": 990
+  },
+  {
+    "sno": 154,
+    "roll_no": "2631956",
+    "name": "ADITYA HRIDAY UPADHYAY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 201,
+    "f_total": 990
+  },
+  {
+    "sno": 155,
+    "roll_no": "6408278",
+    "name": "SAKSHAM SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 204,
+    "f_total": 989
+  },
+  {
+    "sno": 156,
+    "roll_no": "1103082",
+    "name": "TANVI BAMNAWAT",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 193,
+    "f_total": 989
+  },
+  {
+    "sno": 157,
+    "roll_no": "0851961",
+    "name": "WASIM UR RAHMAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 809,
+    "pt_marks": 180,
+    "f_total": 989
+  },
+  {
+    "sno": 158,
+    "roll_no": "0238191",
+    "name": "ANINDYA PANDEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 209,
+    "f_total": 989
+  },
+  {
+    "sno": 159,
+    "roll_no": "0806441",
+    "name": "VIKAS SINGH PANWAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 201,
+    "f_total": 988
+  },
+  {
+    "sno": 160,
+    "roll_no": "6903691",
+    "name": "SRISHTI GOYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 193,
+    "f_total": 988
+  },
+  {
+    "sno": 161,
+    "roll_no": "0852662",
+    "name": "SANDESH JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 178,
+    "f_total": 988
+  },
+  {
+    "sno": 162,
+    "roll_no": "0308471",
+    "name": "SURYA VK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 206,
+    "f_total": 987
+  },
+  {
+    "sno": 163,
+    "roll_no": "1413554",
+    "name": "RISHABH JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 183,
+    "f_total": 987
+  },
+  {
+    "sno": 164,
+    "roll_no": "0819267",
+    "name": "LAKSHAY AGGARWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 182,
+    "f_total": 987
+  },
+  {
+    "sno": 165,
+    "roll_no": "0802250",
+    "name": "SANSKRITI SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 171,
+    "f_total": 987
+  },
+  {
+    "sno": 166,
+    "roll_no": "1912974",
+    "name": "DIVYA S",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 187,
+    "f_total": 987
+  },
+  {
+    "sno": 167,
+    "roll_no": "1913161",
+    "name": "KAJAL RAJU",
+    "comm": "OBC",
+    "pwbd": "PwBD-1",
+    "w_total": 781,
+    "pt_marks": 205,
+    "f_total": 986
+  },
+  {
+    "sno": 168,
+    "roll_no": "8701911",
+    "name": "SOUMYA SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 190,
+    "f_total": 986
+  },
+  {
+    "sno": 169,
+    "roll_no": "0332728",
+    "name": "SHREYANS GOMES",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 195,
+    "f_total": 986
+  },
+  {
+    "sno": 170,
+    "roll_no": "6304951",
+    "name": "ABHIJEET JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 215,
+    "f_total": 986
+  },
+  {
+    "sno": 171,
+    "roll_no": "0803409",
+    "name": "RUCHI SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 205,
+    "f_total": 986
+  },
+  {
+    "sno": 172,
+    "roll_no": "5701115",
+    "name": "NITHIN PRADEEP",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 190,
+    "f_total": 986
+  },
+  {
+    "sno": 173,
+    "roll_no": "0334931",
+    "name": "AKSHAT BALDWA",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 791,
+    "pt_marks": 195,
+    "f_total": 986
+  },
+  {
+    "sno": 174,
+    "roll_no": "0807221",
+    "name": "UJJWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 801,
+    "pt_marks": 185,
+    "f_total": 986
+  },
+  {
+    "sno": 175,
+    "roll_no": "0850645",
+    "name": "ARYAN SIRSIKAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 187,
+    "f_total": 986
+  },
+  {
+    "sno": 176,
+    "roll_no": "6112737",
+    "name": "RAVI SHEKHAR SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 180,
+    "f_total": 986
+  },
+  {
+    "sno": 177,
+    "roll_no": "6607044",
+    "name": "BACHHAV KARTIK RAVINDRA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 809,
+    "pt_marks": 177,
+    "f_total": 986
+  },
+  {
+    "sno": 178,
+    "roll_no": "1036767",
+    "name": "BANOTH LAXMI RACHANA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 204,
+    "f_total": 985
+  },
+  {
+    "sno": 179,
+    "roll_no": "5812123",
+    "name": "UTKARSH PATHAK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 195,
+    "f_total": 985
+  },
+  {
+    "sno": 180,
+    "roll_no": "1124370",
+    "name": "NEERAJ TRAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 205,
+    "f_total": 985
+  },
+  {
+    "sno": 181,
+    "roll_no": "1208976",
+    "name": "S RESHMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 206,
+    "f_total": 985
+  },
+  {
+    "sno": 182,
+    "roll_no": "4200442",
+    "name": "DIVYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 825,
+    "pt_marks": 160,
+    "f_total": 985
+  },
+  {
+    "sno": 183,
+    "roll_no": "6406705",
+    "name": "DAISY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 820,
+    "pt_marks": 165,
+    "f_total": 985
+  },
+  {
+    "sno": 184,
+    "roll_no": "1200008",
+    "name": "KIRUTHIKA M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 205,
+    "f_total": 985
+  },
+  {
+    "sno": 185,
+    "roll_no": "4111446",
+    "name": "RITIKA PANDEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 187,
+    "f_total": 985
+  },
+  {
+    "sno": 186,
+    "roll_no": "6905371",
+    "name": "ASHISH SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 179,
+    "f_total": 985
+  },
+  {
+    "sno": 187,
+    "roll_no": "0901935",
+    "name": "ABHIGYAN KHAUND",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 193,
+    "f_total": 985
+  },
+  {
+    "sno": 188,
+    "roll_no": "0310296",
+    "name": "ANUBHAV AGRAWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 180,
+    "f_total": 985
+  },
+  {
+    "sno": 189,
+    "roll_no": "0824020",
+    "name": "ADITYA PATHAK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 206,
+    "f_total": 984
+  },
+  {
+    "sno": 190,
+    "roll_no": "3900314",
+    "name": "KRUPA A JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 188,
+    "f_total": 984
+  },
+  {
+    "sno": 191,
+    "roll_no": "0827591",
+    "name": "JATIN KUMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 809,
+    "pt_marks": 175,
+    "f_total": 984
+  },
+  {
+    "sno": 192,
+    "roll_no": "5922292",
+    "name": "GARV GARG",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 179,
+    "f_total": 984
+  },
+  {
+    "sno": 193,
+    "roll_no": "1011785",
+    "name": "D S K PRACHET",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 204,
+    "f_total": 984
+  },
+  {
+    "sno": 194,
+    "roll_no": "6700717",
+    "name": "SHREYANSH BARODIYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 211,
+    "f_total": 984
+  },
+  {
+    "sno": 195,
+    "roll_no": "0117687",
+    "name": "MENDAPARA TUSHAR HIMMATBHAI",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 824,
+    "pt_marks": 160,
+    "f_total": 984
+  },
+  {
+    "sno": 196,
+    "roll_no": "5201860",
+    "name": "PRATEEK JOSHI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 818,
+    "pt_marks": 165,
+    "f_total": 983
+  },
+  {
+    "sno": 197,
+    "roll_no": "1204330",
+    "name": "SESHAN M S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 205,
+    "f_total": 983
+  },
+  {
+    "sno": 198,
+    "roll_no": "2639874",
+    "name": "MUDITA AGARWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 195,
+    "f_total": 983
+  },
+  {
+    "sno": 199,
+    "roll_no": "0841599",
+    "name": "AYUSH RAJ",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 195,
+    "f_total": 983
+  },
+  {
+    "sno": 200,
+    "roll_no": "0804181",
+    "name": "TANYA SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 184,
+    "f_total": 983
+  },
+  {
+    "sno": 201,
+    "roll_no": "3514744",
+    "name": "SARABRAJ SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 201,
+    "f_total": 983
+  },
+  {
+    "sno": 202,
+    "roll_no": "5700417",
+    "name": "HRIDYA S BIJU",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 813,
+    "pt_marks": 170,
+    "f_total": 983
+  },
+  {
+    "sno": 203,
+    "roll_no": "0827122",
+    "name": "RITIK SINGHVI P",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 195,
+    "f_total": 983
+  },
+  {
+    "sno": 204,
+    "roll_no": "2635169",
+    "name": "GAURAV OJHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 187,
+    "f_total": 983
+  },
+  {
+    "sno": 205,
+    "roll_no": "0823036",
+    "name": "ANKIT JARWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 173,
+    "f_total": 983
+  },
+  {
+    "sno": 206,
+    "roll_no": "0825941",
+    "name": "PRIYANKA YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 193,
+    "f_total": 983
+  },
+  {
+    "sno": 207,
+    "roll_no": "0869491",
+    "name": "SUGANDHA GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 193,
+    "f_total": 983
+  },
+  {
+    "sno": 208,
+    "roll_no": "1408616",
+    "name": "PRATEEK YADAV",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 206,
+    "f_total": 982
+  },
+  {
+    "sno": 209,
+    "roll_no": "0809295",
+    "name": "SAKSHAM RAJPOOT",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 179,
+    "f_total": 982
+  },
+  {
+    "sno": 210,
+    "roll_no": "0509370",
+    "name": "ADITI TAYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 190,
+    "f_total": 982
+  },
+  {
+    "sno": 211,
+    "roll_no": "2614406",
+    "name": "TANISHA MISHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 193,
+    "f_total": 982
+  },
+  {
+    "sno": 212,
+    "roll_no": "2634438",
+    "name": "YASHVARDHAN SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 199,
+    "f_total": 982
+  },
+  {
+    "sno": 213,
+    "roll_no": "4004290",
+    "name": "ARUN PANDIAN N",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 203,
+    "f_total": 982
+  },
+  {
+    "sno": 214,
+    "roll_no": "7704862",
+    "name": "SAKSHEE MISHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 201,
+    "f_total": 982
+  },
+  {
+    "sno": 215,
+    "roll_no": "6306397",
+    "name": "AYUSH PATHAK",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 178,
+    "f_total": 982
+  },
+  {
+    "sno": 216,
+    "roll_no": "0827416",
+    "name": "TUSHAR CHAUHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 185,
+    "f_total": 982
+  },
+  {
+    "sno": 217,
+    "roll_no": "0611589",
+    "name": "ANKIT AGRAWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 179,
+    "f_total": 981
+  },
+  {
+    "sno": 218,
+    "roll_no": "1910896",
+    "name": "PARVATHY S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 204,
+    "f_total": 981
+  },
+  {
+    "sno": 219,
+    "roll_no": "3804526",
+    "name": "AKSHAT BAKLIWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 187,
+    "f_total": 981
+  },
+  {
+    "sno": 220,
+    "roll_no": "6318824",
+    "name": "PRAMOD YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 190,
+    "f_total": 981
+  },
+  {
+    "sno": 221,
+    "roll_no": "1124854",
+    "name": "DEVANSH SARSWAT",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 184,
+    "f_total": 981
+  },
+  {
+    "sno": 222,
+    "roll_no": "5703918",
+    "name": "ANJANA B",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 220,
+    "f_total": 981
+  },
+  {
+    "sno": 223,
+    "roll_no": "0305288",
+    "name": "RITU GOYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 190,
+    "f_total": 981
+  },
+  {
+    "sno": 224,
+    "roll_no": "0846626",
+    "name": "RAHUL J PATIL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 201,
+    "f_total": 980
+  },
+  {
+    "sno": 225,
+    "roll_no": "1411188",
+    "name": "MUTHUARASI M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 195,
+    "f_total": 980
+  },
+  {
+    "sno": 226,
+    "roll_no": "6622801",
+    "name": "BEHERE SHUBHAM SHARAD",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 201,
+    "f_total": 980
+  },
+  {
+    "sno": 227,
+    "roll_no": "4000660",
+    "name": "MAHANDHI R",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 200,
+    "f_total": 980
+  },
+  {
+    "sno": 228,
+    "roll_no": "6300876",
+    "name": "ANUSHTHA KALIA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 208,
+    "f_total": 980
+  },
+  {
+    "sno": 229,
+    "roll_no": "8701886",
+    "name": "TANMAY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 190,
+    "f_total": 980
+  },
+  {
+    "sno": 230,
+    "roll_no": "1211575",
+    "name": "INDUMATHI K",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 175,
+    "f_total": 980
+  },
+  {
+    "sno": 231,
+    "roll_no": "2611001",
+    "name": "ABHISHEK KUMAR JHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 210,
+    "f_total": 980
+  },
+  {
+    "sno": 232,
+    "roll_no": "1525565",
+    "name": "PRIYA KUMARI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 194,
+    "f_total": 980
+  },
+  {
+    "sno": 233,
+    "roll_no": "6900229",
+    "name": "AKASH DEEP",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 198,
+    "f_total": 980
+  },
+  {
+    "sno": 234,
+    "roll_no": "1912847",
+    "name": "ABHIJIT ASOKAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 801,
+    "pt_marks": 179,
+    "f_total": 980
+  },
+  {
+    "sno": 235,
+    "roll_no": "0824904",
+    "name": "DISHA DHANKHAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 193,
+    "f_total": 980
+  },
+  {
+    "sno": 236,
+    "roll_no": "5800093",
+    "name": "DEVANGI MEENA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 172,
+    "f_total": 980
+  },
+  {
+    "sno": 237,
+    "roll_no": "0844206",
+    "name": "NITISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 173,
+    "f_total": 980
+  },
+  {
+    "sno": 238,
+    "roll_no": "8601694",
+    "name": "AYUSH KRISHNA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 200,
+    "f_total": 980
+  },
+  {
+    "sno": 239,
+    "roll_no": "2400167",
+    "name": "SMITHA SABU",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 185,
+    "f_total": 979
+  },
+  {
+    "sno": 240,
+    "roll_no": "5918344",
+    "name": "GARIMA SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 193,
+    "f_total": 979
+  },
+  {
+    "sno": 241,
+    "roll_no": "0400179",
+    "name": "NEERAJ NISCHAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 190,
+    "f_total": 979
+  },
+  {
+    "sno": 242,
+    "roll_no": "0866165",
+    "name": "PULKIT JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 180,
+    "f_total": 979
+  },
+  {
+    "sno": 243,
+    "roll_no": "3526099",
+    "name": "MUKUL JINDAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 176,
+    "f_total": 979
+  },
+  {
+    "sno": 244,
+    "roll_no": "6318977",
+    "name": "SUKANT JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 214,
+    "f_total": 979
+  },
+  {
+    "sno": 245,
+    "roll_no": "0831382",
+    "name": "PRANAY PRASOON",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 185,
+    "f_total": 978
+  },
+  {
+    "sno": 246,
+    "roll_no": "6103691",
+    "name": "SHASHWAT AGRAWAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 215,
+    "f_total": 978
+  },
+  {
+    "sno": 247,
+    "roll_no": "0840004",
+    "name": "ABHINAV ASHOK",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 193,
+    "f_total": 978
+  },
+  {
+    "sno": 248,
+    "roll_no": "1901682",
+    "name": "ARAVIND ISWARANKUTTY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 190,
+    "f_total": 978
+  },
+  {
+    "sno": 249,
+    "roll_no": "0408573",
+    "name": "POOJA SONI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 190,
+    "f_total": 978
+  },
+  {
+    "sno": 250,
+    "roll_no": "5801248",
+    "name": "PRANJAL RAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 190,
+    "f_total": 978
+  },
+  {
+    "sno": 251,
+    "roll_no": "1134890",
+    "name": "ANUSHA JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 175,
+    "f_total": 978
+  },
+  {
+    "sno": 252,
+    "roll_no": "6311681",
+    "name": "NISHANT SINGHAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 187,
+    "f_total": 978
+  },
+  {
+    "sno": 253,
+    "roll_no": "0413785",
+    "name": "SOPHIA SIDDIQUI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 205,
+    "f_total": 978
+  },
+  {
+    "sno": 254,
+    "roll_no": "1801309",
+    "name": "TOWSEEF AHMAD GANAIE",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 200,
+    "f_total": 978
+  },
+  {
+    "sno": 255,
+    "roll_no": "0859469",
+    "name": "ANKIT RAUSHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 829,
+    "pt_marks": 149,
+    "f_total": 978
+  },
+  {
+    "sno": 256,
+    "roll_no": "1026079",
+    "name": "CHEJARLA ASWANI KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 173,
+    "f_total": 978
+  },
+  {
+    "sno": 257,
+    "roll_no": "1219330",
+    "name": "U HARSHA VEENA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 215,
+    "f_total": 977
+  },
+  {
+    "sno": 258,
+    "roll_no": "6415814",
+    "name": "ANUPRIYA RAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 208,
+    "f_total": 977
+  },
+  {
+    "sno": 259,
+    "roll_no": "1011905",
+    "name": "S VARSHITH REDDY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 206,
+    "f_total": 977
+  },
+  {
+    "sno": 260,
+    "roll_no": "0414321",
+    "name": "PRACHI CHOUHAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 806,
+    "pt_marks": 171,
+    "f_total": 977
+  },
+  {
+    "sno": 261,
+    "roll_no": "0848737",
+    "name": "HARSH SANTOSH LODHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 184,
+    "f_total": 977
+  },
+  {
+    "sno": 262,
+    "roll_no": "0102842",
+    "name": "BHATT KIRTAN TUSHAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 193,
+    "f_total": 977
+  },
+  {
+    "sno": 263,
+    "roll_no": "1110887",
+    "name": "HIMANSHU SINGH NIMORIA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 817,
+    "pt_marks": 160,
+    "f_total": 977
+  },
+  {
+    "sno": 264,
+    "roll_no": "6317279",
+    "name": "NIDHI GOYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 812,
+    "pt_marks": 165,
+    "f_total": 977
+  },
+  {
+    "sno": 265,
+    "roll_no": "6302004",
+    "name": "PRAKHYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 824,
+    "pt_marks": 153,
+    "f_total": 977
+  },
+  {
+    "sno": 266,
+    "roll_no": "0116379",
+    "name": "PATEL ANIKET KAMLESHBHAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 187,
+    "f_total": 977
+  },
+  {
+    "sno": 267,
+    "roll_no": "7814387",
+    "name": "RISHUL NEEMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 184,
+    "f_total": 977
+  },
+  {
+    "sno": 268,
+    "roll_no": "0868007",
+    "name": "ISHITA SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 193,
+    "f_total": 977
+  },
+  {
+    "sno": 269,
+    "roll_no": "2605666",
+    "name": "KARTIKEY SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 189,
+    "f_total": 977
+  },
+  {
+    "sno": 270,
+    "roll_no": "0846073",
+    "name": "ADITYA TALWAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 195,
+    "f_total": 976
+  },
+  {
+    "sno": 271,
+    "roll_no": "1908537",
+    "name": "SIDHARTH M JOY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 215,
+    "f_total": 976
+  },
+  {
+    "sno": 272,
+    "roll_no": "0825970",
+    "name": "ESHA JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 193,
+    "f_total": 976
+  },
+  {
+    "sno": 273,
+    "roll_no": "0843242",
+    "name": "SALONI VATS",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 185,
+    "f_total": 976
+  },
+  {
+    "sno": 274,
+    "roll_no": "0412298",
+    "name": "ANJANI MISHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 195,
+    "f_total": 976
+  },
+  {
+    "sno": 275,
+    "roll_no": "0507279",
+    "name": "MUNDRA SHRAVAN BRIJRATAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 184,
+    "f_total": 976
+  },
+  {
+    "sno": 276,
+    "roll_no": "1413940",
+    "name": "VIVEK SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 171,
+    "f_total": 975
+  },
+  {
+    "sno": 277,
+    "roll_no": "1416009",
+    "name": "DEEPESH SINGH KAIRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 165,
+    "f_total": 975
+  },
+  {
+    "sno": 278,
+    "roll_no": "5905241",
+    "name": "VANAJ VIDYAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 210,
+    "f_total": 975
+  },
+  {
+    "sno": 279,
+    "roll_no": "0603140",
+    "name": "AKASH KUMAR RAI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 175,
+    "f_total": 975
+  },
+  {
+    "sno": 280,
+    "roll_no": "5818592",
+    "name": "KUMAR KANISHK",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 200,
+    "f_total": 975
+  },
+  {
+    "sno": 281,
+    "roll_no": "1135209",
+    "name": "Mohit Aggarwal Nadbaiwalla",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 173,
+    "f_total": 975
+  },
+  {
+    "sno": 282,
+    "roll_no": "0862638",
+    "name": "DOMMETI VINAY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 187,
+    "f_total": 975
+  },
+  {
+    "sno": 283,
+    "roll_no": "6629611",
+    "name": "PALIMKAR RUSHIKESH RAMKISHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 179,
+    "f_total": 975
+  },
+  {
+    "sno": 284,
+    "roll_no": "1905046",
+    "name": "ANUSHA A S",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 190,
+    "f_total": 975
+  },
+  {
+    "sno": 285,
+    "roll_no": "0705627",
+    "name": "SAI RAMAN PATRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 165,
+    "f_total": 975
+  },
+  {
+    "sno": 286,
+    "roll_no": "2602154",
+    "name": "YOGENDRA KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 190,
+    "f_total": 974
+  },
+  {
+    "sno": 287,
+    "roll_no": "0834723",
+    "name": "PRAJAPATI JITENDRA MOTILAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 195,
+    "f_total": 974
+  },
+  {
+    "sno": 288,
+    "roll_no": "0858863",
+    "name": "PREETI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 824,
+    "pt_marks": 150,
+    "f_total": 974
+  },
+  {
+    "sno": 289,
+    "roll_no": "3518783",
+    "name": "ALAN SIBY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 202,
+    "f_total": 974
+  },
+  {
+    "sno": 290,
+    "roll_no": "0867386",
+    "name": "SANJEEV KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 185,
+    "f_total": 974
+  },
+  {
+    "sno": 291,
+    "roll_no": "1203599",
+    "name": "PADMAVATHI S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 180,
+    "f_total": 974
+  },
+  {
+    "sno": 292,
+    "roll_no": "0107926",
+    "name": "SARAVADIYA SAVANKUMAR PRAVINBHAI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 174,
+    "f_total": 974
+  },
+  {
+    "sno": 293,
+    "roll_no": "6001999",
+    "name": "SHIVANSH TRIPATHI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 199,
+    "f_total": 974
+  },
+  {
+    "sno": 294,
+    "roll_no": "2636433",
+    "name": "ABHIJEET NANDAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 759,
+    "pt_marks": 215,
+    "f_total": 974
+  },
+  {
+    "sno": 295,
+    "roll_no": "3504213",
+    "name": "AMAN ALOON",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 190,
+    "f_total": 974
+  },
+  {
+    "sno": 296,
+    "roll_no": "0848698",
+    "name": "AMAN JHANWAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 198,
+    "f_total": 973
+  },
+  {
+    "sno": 297,
+    "roll_no": "1041496",
+    "name": "MASAMMAGARI PAVAN KUMAR REDDY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 198,
+    "f_total": 973
+  },
+  {
+    "sno": 298,
+    "roll_no": "0835408",
+    "name": "VAISHNAVI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 764,
+    "pt_marks": 209,
+    "f_total": 973
+  },
+  {
+    "sno": 299,
+    "roll_no": "0903864",
+    "name": "HARSHDEEP SAGAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 210,
+    "f_total": 973
+  },
+  {
+    "sno": 300,
+    "roll_no": "0800630",
+    "name": "KRISHNA GOYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 165,
+    "f_total": 973
+  },
+  {
+    "sno": 301,
+    "roll_no": "0856794",
+    "name": "AKANKSHA SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 210,
+    "f_total": 973
+  },
+  {
+    "sno": 302,
+    "roll_no": "0863682",
+    "name": "VAISHNAVI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 165,
+    "f_total": 973
+  },
+  {
+    "sno": 303,
+    "roll_no": "0835335",
+    "name": "LIZA GARGA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 198,
+    "f_total": 973
+  },
+  {
+    "sno": 304,
+    "roll_no": "3515343",
+    "name": "KIRTI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 190,
+    "f_total": 973
+  },
+  {
+    "sno": 305,
+    "roll_no": "6908492",
+    "name": "NITISH KUMAR SINGH",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 770,
+    "pt_marks": 203,
+    "f_total": 973
+  },
+  {
+    "sno": 306,
+    "roll_no": "2001737",
+    "name": "VAIKAVI V S",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 176,
+    "f_total": 973
+  },
+  {
+    "sno": 307,
+    "roll_no": "0830255",
+    "name": "MANTASHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 190,
+    "f_total": 973
+  },
+  {
+    "sno": 308,
+    "roll_no": "1518031",
+    "name": "ABHISHEK SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 201,
+    "f_total": 973
+  },
+  {
+    "sno": 309,
+    "roll_no": "0849798",
+    "name": "PRASHANT SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 193,
+    "f_total": 973
+  },
+  {
+    "sno": 310,
+    "roll_no": "0313785",
+    "name": "CHINMAIEE P",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 179,
+    "f_total": 973
+  },
+  {
+    "sno": 311,
+    "roll_no": "1408136",
+    "name": "TARUN PAWAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 180,
+    "f_total": 973
+  },
+  {
+    "sno": 312,
+    "roll_no": "0861683",
+    "name": "KRITIKA CHAUDHARY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 808,
+    "pt_marks": 165,
+    "f_total": 973
+  },
+  {
+    "sno": 313,
+    "roll_no": "0845120",
+    "name": "PRINCE SETHI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 170,
+    "f_total": 973
+  },
+  {
+    "sno": 314,
+    "roll_no": "5914830",
+    "name": "KOMAL MAVI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 216,
+    "f_total": 972
+  },
+  {
+    "sno": 315,
+    "roll_no": "6410356",
+    "name": "ASHISH KUMAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 210,
+    "f_total": 972
+  },
+  {
+    "sno": 316,
+    "roll_no": "0209687",
+    "name": "VIPIN DEV YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 176,
+    "f_total": 972
+  },
+  {
+    "sno": 317,
+    "roll_no": "1306936",
+    "name": "GAURAV PRATAP SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 190,
+    "f_total": 972
+  },
+  {
+    "sno": 318,
+    "roll_no": "0850991",
+    "name": "RIYA JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 187,
+    "f_total": 972
+  },
+  {
+    "sno": 319,
+    "roll_no": "3522544",
+    "name": "AMANPREET",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 198,
+    "f_total": 972
+  },
+  {
+    "sno": 320,
+    "roll_no": "0839329",
+    "name": "P VIBISHA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 804,
+    "pt_marks": 168,
+    "f_total": 972
+  },
+  {
+    "sno": 321,
+    "roll_no": "5811575",
+    "name": "ASAD AQEEL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 195,
+    "f_total": 972
+  },
+  {
+    "sno": 322,
+    "roll_no": "4003271",
+    "name": "RITA MAHIYA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 195,
+    "f_total": 972
+  },
+  {
+    "sno": 323,
+    "roll_no": "6614486",
+    "name": "JAGTAP MOHINI ASHOK",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 194,
+    "f_total": 972
+  },
+  {
+    "sno": 324,
+    "roll_no": "6800523",
+    "name": "PRIYASHA VERMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 812,
+    "pt_marks": 160,
+    "f_total": 972
+  },
+  {
+    "sno": 325,
+    "roll_no": "0800589",
+    "name": "PRANSHU GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 193,
+    "f_total": 972
+  },
+  {
+    "sno": 326,
+    "roll_no": "2202752",
+    "name": "GARIMA PARMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 817,
+    "pt_marks": 155,
+    "f_total": 972
+  },
+  {
+    "sno": 327,
+    "roll_no": "5914233",
+    "name": "SATVIK SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 821,
+    "pt_marks": 151,
+    "f_total": 972
+  },
+  {
+    "sno": 328,
+    "roll_no": "0851613",
+    "name": "SHUBHAM SINGLA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 165,
+    "f_total": 972
+  },
+  {
+    "sno": 329,
+    "roll_no": "6108969",
+    "name": "SHRUTI OLA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 188,
+    "f_total": 971
+  },
+  {
+    "sno": 330,
+    "roll_no": "0866414",
+    "name": "ANSHIKA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 173,
+    "f_total": 971
+  },
+  {
+    "sno": 331,
+    "roll_no": "0801354",
+    "name": "BHOOMIKA JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 811,
+    "pt_marks": 160,
+    "f_total": 971
+  },
+  {
+    "sno": 332,
+    "roll_no": "1129806",
+    "name": "RAHUL CHOUDHARY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 195,
+    "f_total": 971
+  },
+  {
+    "sno": 333,
+    "roll_no": "0848657",
+    "name": "KARAN SETH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 173,
+    "f_total": 971
+  },
+  {
+    "sno": 334,
+    "roll_no": "0501434",
+    "name": "VISHAL KUMAR SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 201,
+    "f_total": 971
+  },
+  {
+    "sno": 335,
+    "roll_no": "7001051",
+    "name": "SUMER SINGH VIRK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 193,
+    "f_total": 971
+  },
+  {
+    "sno": 336,
+    "roll_no": "6613218",
+    "name": "OZARDE ABHISHEK ABHAY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 171,
+    "f_total": 971
+  },
+  {
+    "sno": 337,
+    "roll_no": "5408154",
+    "name": "UTKARSH MISHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 195,
+    "f_total": 971
+  },
+  {
+    "sno": 338,
+    "roll_no": "1515099",
+    "name": "GAURAV KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 809,
+    "pt_marks": 162,
+    "f_total": 971
+  },
+  {
+    "sno": 339,
+    "roll_no": "0827499",
+    "name": "ANUBHAV",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 171,
+    "f_total": 971
+  },
+  {
+    "sno": 340,
+    "roll_no": "0845001",
+    "name": "KARTIK SINGHAL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 175,
+    "f_total": 971
+  },
+  {
+    "sno": 341,
+    "roll_no": "0709126",
+    "name": "VISHAL PATTANAYAK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 205,
+    "f_total": 971
+  },
+  {
+    "sno": 342,
+    "roll_no": "1143365",
+    "name": "KUNIKA SINGH",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 786,
+    "pt_marks": 184,
+    "f_total": 970
+  },
+  {
+    "sno": 343,
+    "roll_no": "1110004",
+    "name": "SURYA GODARA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 200,
+    "f_total": 970
+  },
+  {
+    "sno": 344,
+    "roll_no": "0842689",
+    "name": "VAIBHAV BHARDWAJ",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 180,
+    "f_total": 970
+  },
+  {
+    "sno": 345,
+    "roll_no": "6104013",
+    "name": "RUDRA PRATAP SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 193,
+    "f_total": 970
+  },
+  {
+    "sno": 346,
+    "roll_no": "0411415",
+    "name": "SOMYA JAIN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 170,
+    "f_total": 970
+  },
+  {
+    "sno": 347,
+    "roll_no": "2635919",
+    "name": "ADARSH PANDEY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 819,
+    "pt_marks": 151,
+    "f_total": 970
+  },
+  {
+    "sno": 348,
+    "roll_no": "1911803",
+    "name": "RAJATH R",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 821,
+    "pt_marks": 149,
+    "f_total": 970
+  },
+  {
+    "sno": 349,
+    "roll_no": "5811584",
+    "name": "PATIL HARSHVARDHAN HARISHCHANDRA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 194,
+    "f_total": 970
+  },
+  {
+    "sno": 350,
+    "roll_no": "0870042",
+    "name": "NITISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "PwBD-2",
+    "w_total": 810,
+    "pt_marks": 160,
+    "f_total": 970
+  },
+  {
+    "sno": 351,
+    "roll_no": "1127387",
+    "name": "ADITI ARORA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 165,
+    "f_total": 970
+  },
+  {
+    "sno": 352,
+    "roll_no": "0502603",
+    "name": "AKSHAT SINGHAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 171,
+    "f_total": 969
+  },
+  {
+    "sno": 353,
+    "roll_no": "2606530",
+    "name": "MUDIT FOUJDAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 178,
+    "f_total": 969
+  },
+  {
+    "sno": 354,
+    "roll_no": "4116180",
+    "name": "MD ISHTEYAQUE RAHMAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 178,
+    "f_total": 969
+  },
+  {
+    "sno": 355,
+    "roll_no": "3801581",
+    "name": "TIDKE HARSHVARDHAN ASHOK",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 193,
+    "f_total": 969
+  },
+  {
+    "sno": 356,
+    "roll_no": "0810358",
+    "name": "SAPNA CHANDEL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 171,
+    "f_total": 969
+  },
+  {
+    "sno": 357,
+    "roll_no": "4112557",
+    "name": "SHREYA JHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 195,
+    "f_total": 969
+  },
+  {
+    "sno": 358,
+    "roll_no": "1027724",
+    "name": "M VENKATESH PRASAD SAGAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 198,
+    "f_total": 969
+  },
+  {
+    "sno": 359,
+    "roll_no": "6315182",
+    "name": "SURAMYA SHARMA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 184,
+    "f_total": 969
+  },
+  {
+    "sno": 360,
+    "roll_no": "1029402",
+    "name": "RAYALAM JAYASREE",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 173,
+    "f_total": 969
+  },
+  {
+    "sno": 361,
+    "roll_no": "2624629",
+    "name": "AYUSHI UPADHYAY",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 206,
+    "f_total": 969
+  },
+  {
+    "sno": 362,
+    "roll_no": "1909226",
+    "name": "AMAL KAMPIYIL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 194,
+    "f_total": 969
+  },
+  {
+    "sno": 363,
+    "roll_no": "0800604",
+    "name": "HARSH JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 173,
+    "f_total": 969
+  },
+  {
+    "sno": 364,
+    "roll_no": "1120455",
+    "name": "SUNITA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 187,
+    "f_total": 968
+  },
+  {
+    "sno": 365,
+    "roll_no": "0606723",
+    "name": "NIHARIKA SINHA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 193,
+    "f_total": 968
+  },
+  {
+    "sno": 366,
+    "roll_no": "6305401",
+    "name": "SWATI ARYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 200,
+    "f_total": 968
+  },
+  {
+    "sno": 367,
+    "roll_no": "0614433",
+    "name": "VAISHNA BISWAS",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 210,
+    "f_total": 968
+  },
+  {
+    "sno": 368,
+    "roll_no": "1520792",
+    "name": "SMRITI ANAND",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 175,
+    "f_total": 968
+  },
+  {
+    "sno": 369,
+    "roll_no": "1140881",
+    "name": "SANDEEP SINGH SHEKHAWAT",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 210,
+    "f_total": 968
+  },
+  {
+    "sno": 370,
+    "roll_no": "5815719",
+    "name": "PRACHI SINGHAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 191,
+    "f_total": 968
+  },
+  {
+    "sno": 371,
+    "roll_no": "2633847",
+    "name": "RAVI SRIVASTAVA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 187,
+    "f_total": 968
+  },
+  {
+    "sno": 372,
+    "roll_no": "5601295",
+    "name": "HARSHIDAA S NAIR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 215,
+    "f_total": 968
+  },
+  {
+    "sno": 373,
+    "roll_no": "6418565",
+    "name": "VAIDEHI GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 185,
+    "f_total": 968
+  },
+  {
+    "sno": 374,
+    "roll_no": "1143064",
+    "name": "PANKAJ YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 187,
+    "f_total": 968
+  },
+  {
+    "sno": 375,
+    "roll_no": "0800283",
+    "name": "ADITYA KAUSHIK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 180,
+    "f_total": 968
+  },
+  {
+    "sno": 376,
+    "roll_no": "2401638",
+    "name": "K R LAKSHMI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 190,
+    "f_total": 968
+  },
+  {
+    "sno": 377,
+    "roll_no": "5804648",
+    "name": "GAURAV KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 165,
+    "f_total": 968
+  },
+  {
+    "sno": 378,
+    "roll_no": "5803377",
+    "name": "SHUBHAM KUMAR SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 175,
+    "f_total": 968
+  },
+  {
+    "sno": 379,
+    "roll_no": "0846655",
+    "name": "RAHUL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 198,
+    "f_total": 967
+  },
+  {
+    "sno": 380,
+    "roll_no": "1910438",
+    "name": "SANDHRA S",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 199,
+    "f_total": 967
+  },
+  {
+    "sno": 381,
+    "roll_no": "2603228",
+    "name": "SHUBHANSHI SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 190,
+    "f_total": 967
+  },
+  {
+    "sno": 382,
+    "roll_no": "6315003",
+    "name": "MOHAMMED ASHMIL SHAH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 204,
+    "f_total": 967
+  },
+  {
+    "sno": 383,
+    "roll_no": "0211924",
+    "name": "DARSHANA SINGH BAGHEL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 192,
+    "f_total": 967
+  },
+  {
+    "sno": 384,
+    "roll_no": "0803879",
+    "name": "RUPAM ARORA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 187,
+    "f_total": 967
+  },
+  {
+    "sno": 385,
+    "roll_no": "3530931",
+    "name": "HARMANPREET SODHI",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 796,
+    "pt_marks": 171,
+    "f_total": 967
+  },
+  {
+    "sno": 386,
+    "roll_no": "0805160",
+    "name": "ARPIT SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 176,
+    "f_total": 967
+  },
+  {
+    "sno": 387,
+    "roll_no": "6406648",
+    "name": "PRIYADARSHI SHREYA DILIPKUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 193,
+    "f_total": 967
+  },
+  {
+    "sno": 388,
+    "roll_no": "3501883",
+    "name": "JAPLEEN KAUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 179,
+    "f_total": 967
+  },
+  {
+    "sno": 389,
+    "roll_no": "0316273",
+    "name": "MANOJ G S",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 190,
+    "f_total": 967
+  },
+  {
+    "sno": 390,
+    "roll_no": "0813465",
+    "name": "AKASH KUMAR GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 193,
+    "f_total": 967
+  },
+  {
+    "sno": 391,
+    "roll_no": "3507085",
+    "name": "YASHWANT",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 816,
+    "pt_marks": 151,
+    "f_total": 967
+  },
+  {
+    "sno": 392,
+    "roll_no": "1136510",
+    "name": "VEDANT SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 180,
+    "f_total": 967
+  },
+  {
+    "sno": 393,
+    "roll_no": "5002770",
+    "name": "YARASI TUSHARIKA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 190,
+    "f_total": 967
+  },
+  {
+    "sno": 394,
+    "roll_no": "0310245",
+    "name": "S DIVYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 812,
+    "pt_marks": 155,
+    "f_total": 967
+  },
+  {
+    "sno": 395,
+    "roll_no": "0855887",
+    "name": "TUSHAR GIRI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 168,
+    "f_total": 967
+  },
+  {
+    "sno": 396,
+    "roll_no": "6302965",
+    "name": "SHUBHAM",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 807,
+    "pt_marks": 160,
+    "f_total": 967
+  },
+  {
+    "sno": 397,
+    "roll_no": "1913172",
+    "name": "JASEELA JANNATH P",
+    "comm": "OBC",
+    "pwbd": "PwBD-2",
+    "w_total": 787,
+    "pt_marks": 179,
+    "f_total": 966
+  },
+  {
+    "sno": 398,
+    "roll_no": "1412943",
+    "name": "ASHUTOSH NAUTIYAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 198,
+    "f_total": 966
+  },
+  {
+    "sno": 399,
+    "roll_no": "1019638",
+    "name": "MERUGU KAUSHIK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 201,
+    "f_total": 966
+  },
+  {
+    "sno": 400,
+    "roll_no": "1526440",
+    "name": "SRISHTI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 200,
+    "f_total": 966
+  },
+  {
+    "sno": 401,
+    "roll_no": "1140548",
+    "name": "PRINCE BARWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 201,
+    "f_total": 966
+  },
+  {
+    "sno": 402,
+    "roll_no": "0507631",
+    "name": "PIYUSH KAPOOR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 193,
+    "f_total": 966
+  },
+  {
+    "sno": 403,
+    "roll_no": "5909172",
+    "name": "KAJAL CHAUHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 815,
+    "pt_marks": 151,
+    "f_total": 966
+  },
+  {
+    "sno": 404,
+    "roll_no": "0831236",
+    "name": "SUKHRAJ SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 190,
+    "f_total": 966
+  },
+  {
+    "sno": 405,
+    "roll_no": "0840080",
+    "name": "SHEETAL CHAUHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 180,
+    "f_total": 966
+  },
+  {
+    "sno": 406,
+    "roll_no": "3509014",
+    "name": "MANNAT LUTHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 797,
+    "pt_marks": 169,
+    "f_total": 966
+  },
+  {
+    "sno": 407,
+    "roll_no": "1203659",
+    "name": "ARUNPRAKASH M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 195,
+    "f_total": 966
+  },
+  {
+    "sno": 408,
+    "roll_no": "3500549",
+    "name": "ASEEM MAHAJAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 190,
+    "f_total": 966
+  },
+  {
+    "sno": 409,
+    "roll_no": "7601779",
+    "name": "C YASHWANTH KUMAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 187,
+    "f_total": 966
+  },
+  {
+    "sno": 410,
+    "roll_no": "1212747",
+    "name": "MOULEESHWARAN S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 163,
+    "f_total": 966
+  },
+  {
+    "sno": 411,
+    "roll_no": "1201049",
+    "name": "SHAHIDA BEGUM S",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 190,
+    "f_total": 966
+  },
+  {
+    "sno": 412,
+    "roll_no": "0411117",
+    "name": "HARSH JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 803,
+    "pt_marks": 163,
+    "f_total": 966
+  },
+  {
+    "sno": 413,
+    "roll_no": "6305155",
+    "name": "SUHASINI MITTAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 168,
+    "f_total": 966
+  },
+  {
+    "sno": 414,
+    "roll_no": "6418101",
+    "name": "ADHYAYAN BAJPAI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 786,
+    "pt_marks": 180,
+    "f_total": 966
+  },
+  {
+    "sno": 415,
+    "roll_no": "0841896",
+    "name": "SHADAB ALI KHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 176,
+    "f_total": 965
+  },
+  {
+    "sno": 416,
+    "roll_no": "0805368",
+    "name": "AKASH PUROHIT",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 182,
+    "f_total": 965
+  },
+  {
+    "sno": 417,
+    "roll_no": "6304171",
+    "name": "KUMAR ANIKET",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 190,
+    "f_total": 965
+  },
+  {
+    "sno": 418,
+    "roll_no": "0803192",
+    "name": "DIVYA SRIVASTAVA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 759,
+    "pt_marks": 206,
+    "f_total": 965
+  },
+  {
+    "sno": 419,
+    "roll_no": "2605054",
+    "name": "BHARAT DUTT TIWARI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 198,
+    "f_total": 965
+  },
+  {
+    "sno": 420,
+    "roll_no": "0859215",
+    "name": "HITESH CHAND MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 155,
+    "f_total": 965
+  },
+  {
+    "sno": 421,
+    "roll_no": "0806321",
+    "name": "RAHUL NAGPAL",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 165,
+    "f_total": 965
+  },
+  {
+    "sno": 422,
+    "roll_no": "3507352",
+    "name": "JASPREET KAUR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 798,
+    "pt_marks": 167,
+    "f_total": 965
+  },
+  {
+    "sno": 423,
+    "roll_no": "6402237",
+    "name": "SHUBHAM MISHRA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 193,
+    "f_total": 965
+  },
+  {
+    "sno": 424,
+    "roll_no": "1520720",
+    "name": "HARSH VARDHAN ASHOK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 200,
+    "f_total": 965
+  },
+  {
+    "sno": 425,
+    "roll_no": "0869735",
+    "name": "MANMOHAN TONGARIA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 184,
+    "f_total": 965
+  },
+  {
+    "sno": 426,
+    "roll_no": "5203678",
+    "name": "YUGANSH BHATNAGAR",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 805,
+    "pt_marks": 160,
+    "f_total": 965
+  },
+  {
+    "sno": 427,
+    "roll_no": "8604373",
+    "name": "UTSAV PRASHANT RACCA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 179,
+    "f_total": 964
+  },
+  {
+    "sno": 428,
+    "roll_no": "6012319",
+    "name": "ANIMESH MISHRA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 201,
+    "f_total": 964
+  },
+  {
+    "sno": 429,
+    "roll_no": "1412531",
+    "name": "MUHAMMED SWALAH T A",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 193,
+    "f_total": 964
+  },
+  {
+    "sno": 430,
+    "roll_no": "6612897",
+    "name": "KUNAL S AHIRRAO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 170,
+    "f_total": 964
+  },
+  {
+    "sno": 431,
+    "roll_no": "6309114",
+    "name": "SIDDHARTH KRISHNA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 183,
+    "f_total": 964
+  },
+  {
+    "sno": 432,
+    "roll_no": "0801929",
+    "name": "GOUTAM THAKURI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 764,
+    "pt_marks": 200,
+    "f_total": 964
+  },
+  {
+    "sno": 433,
+    "roll_no": "5806534",
+    "name": "SHASHANK GUPTA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 800,
+    "pt_marks": 164,
+    "f_total": 964
+  },
+  {
+    "sno": 434,
+    "roll_no": "3803481",
+    "name": "POL PRAJAWAL RAJU",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 198,
+    "f_total": 964
+  },
+  {
+    "sno": 435,
+    "roll_no": "3504647",
+    "name": "VIRENDER SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 184,
+    "f_total": 964
+  },
+  {
+    "sno": 436,
+    "roll_no": "0321396",
+    "name": "A MADHU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 170,
+    "f_total": 964
+  },
+  {
+    "sno": 437,
+    "roll_no": "0402937",
+    "name": "TARUN PARTAP MAURYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 184,
+    "f_total": 964
+  },
+  {
+    "sno": 438,
+    "roll_no": "5916240",
+    "name": "AKASH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 185,
+    "f_total": 963
+  },
+  {
+    "sno": 439,
+    "roll_no": "7400956",
+    "name": "KIRUBAKARAN N",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 201,
+    "f_total": 963
+  },
+  {
+    "sno": 440,
+    "roll_no": "7500996",
+    "name": "RANJITH KUMAR R",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 202,
+    "f_total": 963
+  },
+  {
+    "sno": 441,
+    "roll_no": "5909709",
+    "name": "ABHISHEK JAYANT",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 173,
+    "f_total": 963
+  },
+  {
+    "sno": 442,
+    "roll_no": "6304184",
+    "name": "ANKITA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 200,
+    "f_total": 963
+  },
+  {
+    "sno": 443,
+    "roll_no": "0602382",
+    "name": "DEBJYOTI HALDER",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 179,
+    "f_total": 963
+  },
+  {
+    "sno": 444,
+    "roll_no": "5916524",
+    "name": "MANSI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 171,
+    "f_total": 963
+  },
+  {
+    "sno": 445,
+    "roll_no": "5916380",
+    "name": "ANIL MISHRA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 198,
+    "f_total": 963
+  },
+  {
+    "sno": 446,
+    "roll_no": "1109510",
+    "name": "JEEVESH SHROTRIYA",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 168,
+    "f_total": 963
+  },
+  {
+    "sno": 447,
+    "roll_no": "8004304",
+    "name": "MIMANSA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 179,
+    "f_total": 963
+  },
+  {
+    "sno": 448,
+    "roll_no": "1200884",
+    "name": "SATHIYA PRIYA C",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 200,
+    "f_total": 963
+  },
+  {
+    "sno": 449,
+    "roll_no": "0512032",
+    "name": "MAGDUM ABHISHEK SURESH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 179,
+    "f_total": 963
+  },
+  {
+    "sno": 450,
+    "roll_no": "0852025",
+    "name": "SANIA SEERVI",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 206,
+    "f_total": 963
+  },
+  {
+    "sno": 451,
+    "roll_no": "1911250",
+    "name": "ATHIDHI KRISHNADEV B",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 778,
+    "pt_marks": 185,
+    "f_total": 963
+  },
+  {
+    "sno": 452,
+    "roll_no": "7703258",
+    "name": "AJAY GUPTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 168,
+    "f_total": 963
+  },
+  {
+    "sno": 453,
+    "roll_no": "6101869",
+    "name": "SHIKSHA PATHAK",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 195,
+    "f_total": 963
+  },
+  {
+    "sno": 454,
+    "roll_no": "1517936",
+    "name": "AKANSHA SINGH",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 179,
+    "f_total": 963
+  },
+  {
+    "sno": 455,
+    "roll_no": "6303619",
+    "name": "SHOIAB",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 170,
+    "f_total": 963
+  },
+  {
+    "sno": 456,
+    "roll_no": "3405488",
+    "name": "RITIKA BHAN",
+    "comm": "",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 187,
+    "f_total": 963
+  },
+  {
+    "sno": 457,
+    "roll_no": "2602708",
+    "name": "ROLI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 179,
+    "f_total": 963
+  },
+  {
+    "sno": 458,
+    "roll_no": "0864198",
+    "name": "ANUPAM SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 201,
+    "f_total": 962
+  },
+  {
+    "sno": 459,
+    "roll_no": "1216193",
+    "name": "INDHUJA U S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 190,
+    "f_total": 962
+  },
+  {
+    "sno": 460,
+    "roll_no": "1121717",
+    "name": "GARIMA SHARMA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 179,
+    "f_total": 962
+  },
+  {
+    "sno": 461,
+    "roll_no": "0855346",
+    "name": "AAYUSH SWAMI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 210,
+    "f_total": 962
+  },
+  {
+    "sno": 462,
+    "roll_no": "0311146",
+    "name": "VARUN GOWDA P",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 195,
+    "f_total": 962
+  },
+  {
+    "sno": 463,
+    "roll_no": "1016520",
+    "name": "SOWROTU RAMU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 189,
+    "f_total": 962
+  },
+  {
+    "sno": 464,
+    "roll_no": "0802091",
+    "name": "AKHILESH GUNDU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 187,
+    "f_total": 962
+  },
+  {
+    "sno": 465,
+    "roll_no": "6311616",
+    "name": "MUKESH BARNWAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 169,
+    "f_total": 962
+  },
+  {
+    "sno": 466,
+    "roll_no": "3504863",
+    "name": "NIDHI",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 184,
+    "f_total": 961
+  },
+  {
+    "sno": 467,
+    "roll_no": "0707436",
+    "name": "DEBABRATA PRAMANIK",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 200,
+    "f_total": 961
+  },
+  {
+    "sno": 468,
+    "roll_no": "1006190",
+    "name": "RAPARTHI PREETHI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 205,
+    "f_total": 961
+  },
+  {
+    "sno": 469,
+    "roll_no": "7302150",
+    "name": "NIVEDITA C BHAVIMANI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 190,
+    "f_total": 961
+  },
+  {
+    "sno": 470,
+    "roll_no": "6313558",
+    "name": "ROHIT GARG",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 210,
+    "f_total": 961
+  },
+  {
+    "sno": 471,
+    "roll_no": "0828341",
+    "name": "AKASH NIGAM",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 184,
+    "f_total": 961
+  },
+  {
+    "sno": 472,
+    "roll_no": "1034679",
+    "name": "BETHI VIKRAM",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 168,
+    "f_total": 961
+  },
+  {
+    "sno": 473,
+    "roll_no": "0103422",
+    "name": "NIKETA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 185,
+    "f_total": 961
+  },
+  {
+    "sno": 474,
+    "roll_no": "0101439",
+    "name": "RAM KISHANKUMAR LAKHMANBHAI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 810,
+    "pt_marks": 151,
+    "f_total": 961
+  },
+  {
+    "sno": 475,
+    "roll_no": "7600795",
+    "name": "S YASHWANTH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 787,
+    "pt_marks": 174,
+    "f_total": 961
+  },
+  {
+    "sno": 476,
+    "roll_no": "6414949",
+    "name": "TEJVEER",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 812,
+    "pt_marks": 149,
+    "f_total": 961
+  },
+  {
+    "sno": 477,
+    "roll_no": "6308992",
+    "name": "YASH KANWAT",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 179,
+    "f_total": 960
+  },
+  {
+    "sno": 478,
+    "roll_no": "6408494",
+    "name": "NAZIA PARWEEN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 179,
+    "f_total": 960
+  },
+  {
+    "sno": 479,
+    "roll_no": "5820510",
+    "name": "ASHUTOSH GARG",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 792,
+    "pt_marks": 168,
+    "f_total": 960
+  },
+  {
+    "sno": 480,
+    "roll_no": "1141183",
+    "name": "SANIDHYA MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 168,
+    "f_total": 960
+  },
+  {
+    "sno": 481,
+    "roll_no": "0225277",
+    "name": "SHASHWAT PANDIT",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 193,
+    "f_total": 959
+  },
+  {
+    "sno": 482,
+    "roll_no": "0843199",
+    "name": "HIMANSHU JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 165,
+    "f_total": 959
+  },
+  {
+    "sno": 483,
+    "roll_no": "5703977",
+    "name": "ATHIRA SUGATHAN K",
+    "comm": "OBC",
+    "pwbd": "PwBD-1",
+    "w_total": 784,
+    "pt_marks": 175,
+    "f_total": 959
+  },
+  {
+    "sno": 484,
+    "roll_no": "1210388",
+    "name": "VINITH V",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 182,
+    "f_total": 959
+  },
+  {
+    "sno": 485,
+    "roll_no": "1210110",
+    "name": "SHEIK MOHAMED HABISUDEEN S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 165,
+    "f_total": 959
+  },
+  {
+    "sno": 486,
+    "roll_no": "0311692",
+    "name": "S NIVED KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 176,
+    "f_total": 959
+  },
+  {
+    "sno": 487,
+    "roll_no": "6903533",
+    "name": "VIVEK YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 185,
+    "f_total": 959
+  },
+  {
+    "sno": 488,
+    "roll_no": "3510022",
+    "name": "LOVEKESH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 175,
+    "f_total": 958
+  },
+  {
+    "sno": 489,
+    "roll_no": "8601577",
+    "name": "AHIRE DHANASHRI JIBHAU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 165,
+    "f_total": 958
+  },
+  {
+    "sno": 490,
+    "roll_no": "6301121",
+    "name": "MANJEET SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 190,
+    "f_total": 958
+  },
+  {
+    "sno": 491,
+    "roll_no": "7814510",
+    "name": "NIKIT SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 195,
+    "f_total": 958
+  },
+  {
+    "sno": 492,
+    "roll_no": "4003335",
+    "name": "VAISHNAVI B",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 173,
+    "f_total": 958
+  },
+  {
+    "sno": 493,
+    "roll_no": "6608366",
+    "name": "PATIL MANOJ RAMCHANDRA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 175,
+    "f_total": 958
+  },
+  {
+    "sno": 494,
+    "roll_no": "7800448",
+    "name": "BHOOPENDRA SINGH DHAKAD",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 182,
+    "f_total": 958
+  },
+  {
+    "sno": 495,
+    "roll_no": "6305794",
+    "name": "SANJEEV GUPTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 195,
+    "f_total": 957
+  },
+  {
+    "sno": 496,
+    "roll_no": "0830955",
+    "name": "KUMAR SHIVRAJ",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 184,
+    "f_total": 957
+  },
+  {
+    "sno": 497,
+    "roll_no": "1912530",
+    "name": "SHEIK MOHAMED NISHATH M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 182,
+    "f_total": 957
+  },
+  {
+    "sno": 498,
+    "roll_no": "5600641",
+    "name": "RESHMA NIVETHA R",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 205,
+    "f_total": 957
+  },
+  {
+    "sno": 499,
+    "roll_no": "1123318",
+    "name": "PRAVEEN RATNOO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 201,
+    "f_total": 957
+  },
+  {
+    "sno": 500,
+    "roll_no": "3515870",
+    "name": "SAHIL SIHAG",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 178,
+    "f_total": 957
+  },
+  {
+    "sno": 501,
+    "roll_no": "1406160",
+    "name": "PRADUMAN BIJALWAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 182,
+    "f_total": 956
+  },
+  {
+    "sno": 502,
+    "roll_no": "0843715",
+    "name": "SANJAY KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 165,
+    "f_total": 956
+  },
+  {
+    "sno": 503,
+    "roll_no": "3507875",
+    "name": "ARANYA CAIMI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 179,
+    "f_total": 956
+  },
+  {
+    "sno": 504,
+    "roll_no": "0332114",
+    "name": "VISHAKHA KADAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 193,
+    "f_total": 956
+  },
+  {
+    "sno": 505,
+    "roll_no": "2613231",
+    "name": "AMAN VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 210,
+    "f_total": 956
+  },
+  {
+    "sno": 506,
+    "roll_no": "6301247",
+    "name": "ROHIT",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 195,
+    "f_total": 956
+  },
+  {
+    "sno": 507,
+    "roll_no": "1202466",
+    "name": "AGNES MERITTA STEFFY A",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 190,
+    "f_total": 956
+  },
+  {
+    "sno": 508,
+    "roll_no": "0216952",
+    "name": "ADITYA SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 165,
+    "f_total": 956
+  },
+  {
+    "sno": 509,
+    "roll_no": "1138384",
+    "name": "ABHIMANYU SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 193,
+    "f_total": 956
+  },
+  {
+    "sno": 510,
+    "roll_no": "1204126",
+    "name": "ANUSUYA M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 191,
+    "f_total": 956
+  },
+  {
+    "sno": 511,
+    "roll_no": "5702338",
+    "name": "JAHANA SAREEN V P",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 783,
+    "pt_marks": 173,
+    "f_total": 956
+  },
+  {
+    "sno": 512,
+    "roll_no": "0817357",
+    "name": "NANDINI PATIL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 796,
+    "pt_marks": 160,
+    "f_total": 956
+  },
+  {
+    "sno": 513,
+    "roll_no": "5404215",
+    "name": "MINHAJ SHAKEEL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 172,
+    "f_total": 956
+  },
+  {
+    "sno": 514,
+    "roll_no": "1308266",
+    "name": "RAJAT SUNIL WALKE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 179,
+    "f_total": 956
+  },
+  {
+    "sno": 515,
+    "roll_no": "1214979",
+    "name": "NEYA FLOWER S",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 193,
+    "f_total": 955
+  },
+  {
+    "sno": 516,
+    "roll_no": "5810011",
+    "name": "KAALI PRASAD",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 201,
+    "f_total": 955
+  },
+  {
+    "sno": 517,
+    "roll_no": "6616919",
+    "name": "NIKHIL TAMBE",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 179,
+    "f_total": 955
+  },
+  {
+    "sno": 518,
+    "roll_no": "1409075",
+    "name": "AKHIL KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 180,
+    "f_total": 955
+  },
+  {
+    "sno": 519,
+    "roll_no": "2203829",
+    "name": "PARESH KUMAR PRAJAPATI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 170,
+    "f_total": 955
+  },
+  {
+    "sno": 520,
+    "roll_no": "6206462",
+    "name": "HARSHITHA MEDARA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 182,
+    "f_total": 955
+  },
+  {
+    "sno": 521,
+    "roll_no": "0850354",
+    "name": "PREETI KUMARI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 160,
+    "f_total": 955
+  },
+  {
+    "sno": 522,
+    "roll_no": "1219976",
+    "name": "POOJA A",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 200,
+    "f_total": 954
+  },
+  {
+    "sno": 523,
+    "roll_no": "1220922",
+    "name": "PETCHI V",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 759,
+    "pt_marks": 195,
+    "f_total": 954
+  },
+  {
+    "sno": 524,
+    "roll_no": "6406223",
+    "name": "AKARSH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 175,
+    "f_total": 954
+  },
+  {
+    "sno": 525,
+    "roll_no": "0316116",
+    "name": "SOORAJ KL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 193,
+    "f_total": 953
+  },
+  {
+    "sno": 526,
+    "roll_no": "6318625",
+    "name": "SUNNY RAJ SUNNY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 160,
+    "f_total": 953
+  },
+  {
+    "sno": 527,
+    "roll_no": "8604848",
+    "name": "CHAVAN SHRUTI SANTOSH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 171,
+    "f_total": 953
+  },
+  {
+    "sno": 528,
+    "roll_no": "1907817",
+    "name": "ARAVIND NARAYANAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 186,
+    "f_total": 953
+  },
+  {
+    "sno": 529,
+    "roll_no": "6603590",
+    "name": "DIGHE DHANANJAY SANJAY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 173,
+    "f_total": 953
+  },
+  {
+    "sno": 530,
+    "roll_no": "1223051",
+    "name": "VISHALI P",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 184,
+    "f_total": 953
+  },
+  {
+    "sno": 531,
+    "roll_no": "7913385",
+    "name": "NRAPENDRA SINGH TOMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 179,
+    "f_total": 953
+  },
+  {
+    "sno": 532,
+    "roll_no": "2103717",
+    "name": "ABHISHEK KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 165,
+    "f_total": 953
+  },
+  {
+    "sno": 533,
+    "roll_no": "1122564",
+    "name": "SUNIL SIDH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 212,
+    "f_total": 952
+  },
+  {
+    "sno": 534,
+    "roll_no": "1116830",
+    "name": "DIMPAL YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 201,
+    "f_total": 952
+  },
+  {
+    "sno": 535,
+    "roll_no": "2105608",
+    "name": "GULFIZA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 759,
+    "pt_marks": 193,
+    "f_total": 952
+  },
+  {
+    "sno": 536,
+    "roll_no": "1901730",
+    "name": "PADMAJA SURESH A",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 180,
+    "f_total": 952
+  },
+  {
+    "sno": 537,
+    "roll_no": "0800812",
+    "name": "SAURABH RANJAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 212,
+    "f_total": 952
+  },
+  {
+    "sno": 538,
+    "roll_no": "5806939",
+    "name": "VIPIN CHAUDHARY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 189,
+    "f_total": 952
+  },
+  {
+    "sno": 539,
+    "roll_no": "0839095",
+    "name": "KUMBHAR SANKET SADASHIV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 792,
+    "pt_marks": 160,
+    "f_total": 952
+  },
+  {
+    "sno": 540,
+    "roll_no": "5803237",
+    "name": "ADITYA KRISHNA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 190,
+    "f_total": 952
+  },
+  {
+    "sno": 541,
+    "roll_no": "1031203",
+    "name": "VELIMINETI VIKRAM SIMHA REDDY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 162,
+    "f_total": 952
+  },
+  {
+    "sno": 542,
+    "roll_no": "5912766",
+    "name": "ROCKY KASANA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 180,
+    "f_total": 952
+  },
+  {
+    "sno": 543,
+    "roll_no": "1121598",
+    "name": "MANSI MAHOLIA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 190,
+    "f_total": 952
+  },
+  {
+    "sno": 544,
+    "roll_no": "0102856",
+    "name": "SOURABH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 157,
+    "f_total": 952
+  },
+  {
+    "sno": 545,
+    "roll_no": "0859093",
+    "name": "PATIL SAIRAJ PANDITRAO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 159,
+    "f_total": 952
+  },
+  {
+    "sno": 546,
+    "roll_no": "1116404",
+    "name": "DEEPENDRA SAMOTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 794,
+    "pt_marks": 157,
+    "f_total": 951
+  },
+  {
+    "sno": 547,
+    "roll_no": "2205151",
+    "name": "NAMITA SONI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 186,
+    "f_total": 951
+  },
+  {
+    "sno": 548,
+    "roll_no": "0859468",
+    "name": "SUMIT DINKAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 160,
+    "f_total": 951
+  },
+  {
+    "sno": 549,
+    "roll_no": "6418492",
+    "name": "HASHMI MOHAMMAD UMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 176,
+    "f_total": 951
+  },
+  {
+    "sno": 550,
+    "roll_no": "5202164",
+    "name": "RAHUL PARMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 171,
+    "f_total": 951
+  },
+  {
+    "sno": 551,
+    "roll_no": "6320062",
+    "name": "PRIYAM JAIN",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 758,
+    "pt_marks": 193,
+    "f_total": 951
+  },
+  {
+    "sno": 552,
+    "roll_no": "1403078",
+    "name": "RISHABH NAUTIYAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 184,
+    "f_total": 951
+  },
+  {
+    "sno": 553,
+    "roll_no": "6630455",
+    "name": "PATIL ARUSHA SHARAD",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 775,
+    "pt_marks": 176,
+    "f_total": 951
+  },
+  {
+    "sno": 554,
+    "roll_no": "0304096",
+    "name": "DHANANJAYA R",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 175,
+    "f_total": 951
+  },
+  {
+    "sno": 555,
+    "roll_no": "6700509",
+    "name": "PARAS JAYANT MISTRY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 182,
+    "f_total": 951
+  },
+  {
+    "sno": 556,
+    "roll_no": "7302160",
+    "name": "ULLAS M S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 206,
+    "f_total": 950
+  },
+  {
+    "sno": 557,
+    "roll_no": "1912420",
+    "name": "ARIYA VAMANAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 180,
+    "f_total": 950
+  },
+  {
+    "sno": 558,
+    "roll_no": "1911650",
+    "name": "ARUNIMA M S",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 204,
+    "f_total": 950
+  },
+  {
+    "sno": 559,
+    "roll_no": "0108090",
+    "name": "PRIYADARSHI NISHANT KIRITKUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 195,
+    "f_total": 950
+  },
+  {
+    "sno": 560,
+    "roll_no": "0218718",
+    "name": "SHALINI SAROJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 198,
+    "f_total": 950
+  },
+  {
+    "sno": 561,
+    "roll_no": "6621899",
+    "name": "GAIKWAD BAPUSAHEB RATAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 195,
+    "f_total": 950
+  },
+  {
+    "sno": 562,
+    "roll_no": "7805456",
+    "name": "NITESH MALI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 195,
+    "f_total": 950
+  },
+  {
+    "sno": 563,
+    "roll_no": "6901422",
+    "name": "DEEPAK KORKU",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 170,
+    "f_total": 950
+  },
+  {
+    "sno": 564,
+    "roll_no": "5920289",
+    "name": "DEABANSHOO",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 195,
+    "f_total": 950
+  },
+  {
+    "sno": 565,
+    "roll_no": "6309547",
+    "name": "PRASHANT KATIYAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 775,
+    "pt_marks": 175,
+    "f_total": 950
+  },
+  {
+    "sno": 566,
+    "roll_no": "6204557",
+    "name": "KESABOINA AKHIL SAINADH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 179,
+    "f_total": 950
+  },
+  {
+    "sno": 567,
+    "roll_no": "1215423",
+    "name": "P ASWIN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 201,
+    "f_total": 950
+  },
+  {
+    "sno": 568,
+    "roll_no": "0832337",
+    "name": "ASHISH GAURAV",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 200,
+    "f_total": 950
+  },
+  {
+    "sno": 569,
+    "roll_no": "0860149",
+    "name": "SHRUTI MODI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 160,
+    "f_total": 950
+  },
+  {
+    "sno": 570,
+    "roll_no": "4600483",
+    "name": "ABHIGYAN JYOTI BORA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 745,
+    "pt_marks": 205,
+    "f_total": 950
+  },
+  {
+    "sno": 571,
+    "roll_no": "0839635",
+    "name": "AMAN MEHROTRA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 190,
+    "f_total": 950
+  },
+  {
+    "sno": 572,
+    "roll_no": "3411304",
+    "name": "SOOYASH RAJ SHIVAM",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 771,
+    "pt_marks": 179,
+    "f_total": 950
+  },
+  {
+    "sno": 573,
+    "roll_no": "1009885",
+    "name": "SWETHA GUMMALA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 200,
+    "f_total": 950
+  },
+  {
+    "sno": 574,
+    "roll_no": "0839765",
+    "name": "NISHA PHOGAT",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 180,
+    "f_total": 950
+  },
+  {
+    "sno": 575,
+    "roll_no": "0864413",
+    "name": "SHARUKH KHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 193,
+    "f_total": 949
+  },
+  {
+    "sno": 576,
+    "roll_no": "1907730",
+    "name": "ASNA ANWAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 212,
+    "f_total": 949
+  },
+  {
+    "sno": 577,
+    "roll_no": "0807548",
+    "name": "ANUJ PRATAP SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 168,
+    "f_total": 949
+  },
+  {
+    "sno": 578,
+    "roll_no": "0849859",
+    "name": "SHIWANI KUMARI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 195,
+    "f_total": 949
+  },
+  {
+    "sno": 579,
+    "roll_no": "6314254",
+    "name": "DHEERAJ CHOUDHARY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 734,
+    "pt_marks": 215,
+    "f_total": 949
+  },
+  {
+    "sno": 580,
+    "roll_no": "6405860",
+    "name": "SAHIL YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 175,
+    "f_total": 949
+  },
+  {
+    "sno": 581,
+    "roll_no": "1804448",
+    "name": "MUNEEB AFZAL PARRAH",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 751,
+    "pt_marks": 198,
+    "f_total": 949
+  },
+  {
+    "sno": 582,
+    "roll_no": "5809479",
+    "name": "PRAVEEN YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 183,
+    "f_total": 949
+  },
+  {
+    "sno": 583,
+    "roll_no": "6601416",
+    "name": "AMAR BAGHEL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 180,
+    "f_total": 949
+  },
+  {
+    "sno": 584,
+    "roll_no": "6619382",
+    "name": "KOLAPE PRAVIN UTTAMRAO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 195,
+    "f_total": 948
+  },
+  {
+    "sno": 585,
+    "roll_no": "1210465",
+    "name": "ARUNKUMAR A",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 190,
+    "f_total": 948
+  },
+  {
+    "sno": 586,
+    "roll_no": "0101856",
+    "name": "ANSHUL YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 180,
+    "f_total": 948
+  },
+  {
+    "sno": 587,
+    "roll_no": "1114126",
+    "name": "MOHIT MANGAL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 176,
+    "f_total": 948
+  },
+  {
+    "sno": 588,
+    "roll_no": "6405397",
+    "name": "AZEEM AHMAD",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 167,
+    "f_total": 948
+  },
+  {
+    "sno": 589,
+    "roll_no": "6317344",
+    "name": "CHAUHAN JAINEESH RAJENDRA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 193,
+    "f_total": 948
+  },
+  {
+    "sno": 590,
+    "roll_no": "0908187",
+    "name": "MAHESH JAISWAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 793,
+    "pt_marks": 155,
+    "f_total": 948
+  },
+  {
+    "sno": 591,
+    "roll_no": "8601932",
+    "name": "DERLE AVISHKAR VIJAY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 203,
+    "f_total": 947
+  },
+  {
+    "sno": 592,
+    "roll_no": "0853337",
+    "name": "ASHISH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 194,
+    "f_total": 947
+  },
+  {
+    "sno": 593,
+    "roll_no": "5916912",
+    "name": "KAMAL PANT",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 179,
+    "f_total": 947
+  },
+  {
+    "sno": 594,
+    "roll_no": "1204510",
+    "name": "GUNASEKARAN N",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 175,
+    "f_total": 947
+  },
+  {
+    "sno": 595,
+    "roll_no": "1027712",
+    "name": "NEETU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 205,
+    "f_total": 947
+  },
+  {
+    "sno": 596,
+    "roll_no": "0840095",
+    "name": "PRADHUMAN MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 165,
+    "f_total": 947
+  },
+  {
+    "sno": 597,
+    "roll_no": "5815444",
+    "name": "SHIVAM NARAYAN JHA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 208,
+    "f_total": 947
+  },
+  {
+    "sno": 598,
+    "roll_no": "1404371",
+    "name": "NEERAJ YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 190,
+    "f_total": 947
+  },
+  {
+    "sno": 599,
+    "roll_no": "1120897",
+    "name": "ROHIT GOCHER",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 176,
+    "f_total": 946
+  },
+  {
+    "sno": 600,
+    "roll_no": "1404955",
+    "name": "SWAPNIL SEMWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 195,
+    "f_total": 946
+  },
+  {
+    "sno": 601,
+    "roll_no": "6612905",
+    "name": "MALAVEKAR ROHIT TUKARAM",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 170,
+    "f_total": 946
+  },
+  {
+    "sno": 602,
+    "roll_no": "6906418",
+    "name": "DEEPAK BAGHEL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 814,
+    "pt_marks": 132,
+    "f_total": 946
+  },
+  {
+    "sno": 603,
+    "roll_no": "1502254",
+    "name": "AMAN KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 189,
+    "f_total": 946
+  },
+  {
+    "sno": 604,
+    "roll_no": "0408816",
+    "name": "ASHWANI DUBEY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 179,
+    "f_total": 945
+  },
+  {
+    "sno": 605,
+    "roll_no": "3510059",
+    "name": "KANWARPAL SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 180,
+    "f_total": 945
+  },
+  {
+    "sno": 606,
+    "roll_no": "0102165",
+    "name": "JEETKUMAR NAMHA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 190,
+    "f_total": 945
+  },
+  {
+    "sno": 607,
+    "roll_no": "5811881",
+    "name": "ROHIT",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 735,
+    "pt_marks": 210,
+    "f_total": 945
+  },
+  {
+    "sno": 608,
+    "roll_no": "1101263",
+    "name": "SAMBHAV PATNI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 187,
+    "f_total": 945
+  },
+  {
+    "sno": 609,
+    "roll_no": "0112827",
+    "name": "AMRANI ADITYA SANJAY",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 184,
+    "f_total": 945
+  },
+  {
+    "sno": 610,
+    "roll_no": "6629365",
+    "name": "TEKADE ABHISHEK ASHOK",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 175,
+    "f_total": 945
+  },
+  {
+    "sno": 611,
+    "roll_no": "3530933",
+    "name": "UMESH KUMAR",
+    "comm": "OBC",
+    "pwbd": "PwBD-2",
+    "w_total": 773,
+    "pt_marks": 172,
+    "f_total": 945
+  },
+  {
+    "sno": 612,
+    "roll_no": "6409264",
+    "name": "VIJAY PRATAP SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 795,
+    "pt_marks": 150,
+    "f_total": 945
+  },
+  {
+    "sno": 613,
+    "roll_no": "6309171",
+    "name": "ABHISHEK CHAUDHARY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 187,
+    "f_total": 944
+  },
+  {
+    "sno": 614,
+    "roll_no": "6421470",
+    "name": "SAISTA PARWIN",
+    "comm": "",
+    "pwbd": "PwBD-2",
+    "w_total": 751,
+    "pt_marks": 193,
+    "f_total": 944
+  },
+  {
+    "sno": 615,
+    "roll_no": "5921649",
+    "name": "NIKHIL KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 190,
+    "f_total": 944
+  },
+  {
+    "sno": 616,
+    "roll_no": "1519918",
+    "name": "SRINJAY KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 201,
+    "f_total": 944
+  },
+  {
+    "sno": 617,
+    "roll_no": "6400055",
+    "name": "SATYAM PANDEY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 200,
+    "f_total": 944
+  },
+  {
+    "sno": 618,
+    "roll_no": "3523647",
+    "name": "SHAGUN MEHRA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 201,
+    "f_total": 944
+  },
+  {
+    "sno": 619,
+    "roll_no": "6600232",
+    "name": "TAGAD SIDDHARTH LAXMAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 176,
+    "f_total": 944
+  },
+  {
+    "sno": 620,
+    "roll_no": "0837161",
+    "name": "MANAV JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 180,
+    "f_total": 943
+  },
+  {
+    "sno": 621,
+    "roll_no": "0841171",
+    "name": "TESHUKANT",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 201,
+    "f_total": 943
+  },
+  {
+    "sno": 622,
+    "roll_no": "0331770",
+    "name": "MUTTESH GOWDA A S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 175,
+    "f_total": 943
+  },
+  {
+    "sno": 623,
+    "roll_no": "0868426",
+    "name": "DIAMOND SINGH DHRUW",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 734,
+    "pt_marks": 209,
+    "f_total": 943
+  },
+  {
+    "sno": 624,
+    "roll_no": "1213934",
+    "name": "SOUNDARIYA M",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 171,
+    "f_total": 943
+  },
+  {
+    "sno": 625,
+    "roll_no": "8003085",
+    "name": "NOOR ALAM",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 175,
+    "f_total": 943
+  },
+  {
+    "sno": 626,
+    "roll_no": "1212090",
+    "name": "ROSHAN V",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 162,
+    "f_total": 943
+  },
+  {
+    "sno": 627,
+    "roll_no": "1012601",
+    "name": "INDRARCHITHA P",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 190,
+    "f_total": 943
+  },
+  {
+    "sno": 628,
+    "roll_no": "1400106",
+    "name": "MANOJ KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 174,
+    "f_total": 943
+  },
+  {
+    "sno": 629,
+    "roll_no": "0845105",
+    "name": "RANJANA SINGH SENGAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 788,
+    "pt_marks": 155,
+    "f_total": 943
+  },
+  {
+    "sno": 630,
+    "roll_no": "0813648",
+    "name": "YUKTI CHAUHAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 176,
+    "f_total": 943
+  },
+  {
+    "sno": 631,
+    "roll_no": "0400680",
+    "name": "SANDEEP KUMAR SAHU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 190,
+    "f_total": 943
+  },
+  {
+    "sno": 632,
+    "roll_no": "6410407",
+    "name": "RICHA SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 182,
+    "f_total": 943
+  },
+  {
+    "sno": 633,
+    "roll_no": "0806932",
+    "name": "SATYAM SHAH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 727,
+    "pt_marks": 215,
+    "f_total": 942
+  },
+  {
+    "sno": 634,
+    "roll_no": "0801903",
+    "name": "KRISHNA KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 187,
+    "f_total": 942
+  },
+  {
+    "sno": 635,
+    "roll_no": "0832648",
+    "name": "BADAL YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 193,
+    "f_total": 942
+  },
+  {
+    "sno": 636,
+    "roll_no": "1132343",
+    "name": "SHUBHAM MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 198,
+    "f_total": 942
+  },
+  {
+    "sno": 637,
+    "roll_no": "1126245",
+    "name": "SIDDHANT HARITWAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 182,
+    "f_total": 942
+  },
+  {
+    "sno": 638,
+    "roll_no": "6317385",
+    "name": "PUNIT KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 180,
+    "f_total": 942
+  },
+  {
+    "sno": 639,
+    "roll_no": "6417749",
+    "name": "PARUL VAISHNAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 180,
+    "f_total": 942
+  },
+  {
+    "sno": 640,
+    "roll_no": "5106198",
+    "name": "PALLI PRAMOD VISHNU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 182,
+    "f_total": 942
+  },
+  {
+    "sno": 641,
+    "roll_no": "0320635",
+    "name": "SAGAR A",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 190,
+    "f_total": 942
+  },
+  {
+    "sno": 642,
+    "roll_no": "0829636",
+    "name": "SUNIL KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 171,
+    "f_total": 942
+  },
+  {
+    "sno": 643,
+    "roll_no": "0827262",
+    "name": "SHUBHAM KUMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 210,
+    "f_total": 941
+  },
+  {
+    "sno": 644,
+    "roll_no": "1139938",
+    "name": "ANITA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 721,
+    "pt_marks": 220,
+    "f_total": 941
+  },
+  {
+    "sno": 645,
+    "roll_no": "2204884",
+    "name": "MALI JAIDEEP NARAYANLAL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 176,
+    "f_total": 941
+  },
+  {
+    "sno": 646,
+    "roll_no": "6408831",
+    "name": "MOHD IRFAN KAYAMKHANI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 183,
+    "f_total": 941
+  },
+  {
+    "sno": 647,
+    "roll_no": "1304817",
+    "name": "NAIKELE BHAGYASHREE RAJESH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 168,
+    "f_total": 941
+  },
+  {
+    "sno": 648,
+    "roll_no": "2602406",
+    "name": "MOHSINA BANO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 195,
+    "f_total": 941
+  },
+  {
+    "sno": 649,
+    "roll_no": "1525673",
+    "name": "JUHI DAS",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 791,
+    "pt_marks": 150,
+    "f_total": 941
+  },
+  {
+    "sno": 650,
+    "roll_no": "0807236",
+    "name": "ABHISHEK KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 151,
+    "f_total": 941
+  },
+  {
+    "sno": 651,
+    "roll_no": "6700725",
+    "name": "VAKHARE SHIVAM RAJENDRA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 210,
+    "f_total": 941
+  },
+  {
+    "sno": 652,
+    "roll_no": "0844314",
+    "name": "WAHENGBAM RENUDHAR SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 168,
+    "f_total": 941
+  },
+  {
+    "sno": 653,
+    "roll_no": "1120337",
+    "name": "VIJAYPAL BIJARANIYA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 165,
+    "f_total": 941
+  },
+  {
+    "sno": 654,
+    "roll_no": "0829824",
+    "name": "AASHISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 173,
+    "f_total": 941
+  },
+  {
+    "sno": 655,
+    "roll_no": "0865628",
+    "name": "POONAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 169,
+    "f_total": 940
+  },
+  {
+    "sno": 656,
+    "roll_no": "0834855",
+    "name": "DEVESH ARYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 734,
+    "pt_marks": 206,
+    "f_total": 940
+  },
+  {
+    "sno": 657,
+    "roll_no": "6305729",
+    "name": "DUNGAR RAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 190,
+    "f_total": 940
+  },
+  {
+    "sno": 658,
+    "roll_no": "1200542",
+    "name": "ACM ABINESH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 198,
+    "f_total": 940
+  },
+  {
+    "sno": 659,
+    "roll_no": "0806422",
+    "name": "SUSHANT CHAUHAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 171,
+    "f_total": 940
+  },
+  {
+    "sno": 660,
+    "roll_no": "3901822",
+    "name": "PANDURANG S KAMBALI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 183,
+    "f_total": 940
+  },
+  {
+    "sno": 661,
+    "roll_no": "0333163",
+    "name": "CHANDAN Y",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 194,
+    "f_total": 940
+  },
+  {
+    "sno": 662,
+    "roll_no": "0831320",
+    "name": "CHANDRAVAHINI CHAUDHARY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 767,
+    "pt_marks": 173,
+    "f_total": 940
+  },
+  {
+    "sno": 663,
+    "roll_no": "3402501",
+    "name": "GHULAM MAYA DIN",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 191,
+    "f_total": 940
+  },
+  {
+    "sno": 664,
+    "roll_no": "0327986",
+    "name": "BASAVARAJ JAWALI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 802,
+    "pt_marks": 138,
+    "f_total": 940
+  },
+  {
+    "sno": 665,
+    "roll_no": "2626864",
+    "name": "DANISH RABBANI KHAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 747,
+    "pt_marks": 193,
+    "f_total": 940
+  },
+  {
+    "sno": 666,
+    "roll_no": "7804642",
+    "name": "RAJVARDHAN SINGH SISODIA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 171,
+    "f_total": 940
+  },
+  {
+    "sno": 667,
+    "roll_no": "1115156",
+    "name": "JYOTI MOURYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 160,
+    "f_total": 940
+  },
+  {
+    "sno": 668,
+    "roll_no": "5803808",
+    "name": "MD NAYAB ANJUM",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 785,
+    "pt_marks": 155,
+    "f_total": 940
+  },
+  {
+    "sno": 669,
+    "roll_no": "1911802",
+    "name": "AJINA JOSE",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 171,
+    "f_total": 940
+  },
+  {
+    "sno": 670,
+    "roll_no": "8004436",
+    "name": "KAUSHAL KISHORE",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 215,
+    "f_total": 940
+  },
+  {
+    "sno": 671,
+    "roll_no": "6407027",
+    "name": "MOHD ABUZAR ANSARI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 171,
+    "f_total": 940
+  },
+  {
+    "sno": 672,
+    "roll_no": "6106006",
+    "name": "DEEPAK KUMAR KUSHWAHA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 764,
+    "pt_marks": 175,
+    "f_total": 939
+  },
+  {
+    "sno": 673,
+    "roll_no": "2606596",
+    "name": "SURAJ PATEL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 174,
+    "f_total": 939
+  },
+  {
+    "sno": 674,
+    "roll_no": "6106499",
+    "name": "SHUBHAM SAURABH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 764,
+    "pt_marks": 175,
+    "f_total": 939
+  },
+  {
+    "sno": 675,
+    "roll_no": "6606513",
+    "name": "KOLEKAR ASHWINI ARUN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 185,
+    "f_total": 939
+  },
+  {
+    "sno": 676,
+    "roll_no": "1405517",
+    "name": "ANISHETTY ASHISH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 790,
+    "pt_marks": 149,
+    "f_total": 939
+  },
+  {
+    "sno": 677,
+    "roll_no": "1307927",
+    "name": "PRAJWAL NASARE",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 182,
+    "f_total": 939
+  },
+  {
+    "sno": 678,
+    "roll_no": "1139935",
+    "name": "INSA KHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 774,
+    "pt_marks": 165,
+    "f_total": 939
+  },
+  {
+    "sno": 679,
+    "roll_no": "2611588",
+    "name": "KAPIL YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 173,
+    "f_total": 939
+  },
+  {
+    "sno": 680,
+    "roll_no": "2634852",
+    "name": "PRACHI SHEKHAR SONI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 155,
+    "f_total": 939
+  },
+  {
+    "sno": 681,
+    "roll_no": "2634193",
+    "name": "ANUPAM KUMAR VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 782,
+    "pt_marks": 157,
+    "f_total": 939
+  },
+  {
+    "sno": 682,
+    "roll_no": "1039918",
+    "name": "VELIMINETI VIJAYSIMHA REDDY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 182,
+    "f_total": 939
+  },
+  {
+    "sno": 683,
+    "roll_no": "0839053",
+    "name": "JYOTI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 170,
+    "f_total": 939
+  },
+  {
+    "sno": 684,
+    "roll_no": "5409049",
+    "name": "AKASH GANGWAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 160,
+    "f_total": 939
+  },
+  {
+    "sno": 685,
+    "roll_no": "0818067",
+    "name": "NISHU TYAGI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 195,
+    "f_total": 938
+  },
+  {
+    "sno": 686,
+    "roll_no": "0841642",
+    "name": "DEEPIKA PANDAY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 195,
+    "f_total": 938
+  },
+  {
+    "sno": 687,
+    "roll_no": "0501858",
+    "name": "DHAWALE ALPESH BHAUSAHEB",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 165,
+    "f_total": 938
+  },
+  {
+    "sno": 688,
+    "roll_no": "0835049",
+    "name": "PRABHAKAR VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 182,
+    "f_total": 938
+  },
+  {
+    "sno": 689,
+    "roll_no": "1500613",
+    "name": "SAURABH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 185,
+    "f_total": 938
+  },
+  {
+    "sno": 690,
+    "roll_no": "1111294",
+    "name": "NEHA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 184,
+    "f_total": 938
+  },
+  {
+    "sno": 691,
+    "roll_no": "2205224",
+    "name": "PURSHOTAM JHORAD",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 200,
+    "f_total": 938
+  },
+  {
+    "sno": 692,
+    "roll_no": "4002942",
+    "name": "M K MUTHU KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 176,
+    "f_total": 938
+  },
+  {
+    "sno": 693,
+    "roll_no": "1203077",
+    "name": "ADITHYA MARUTHI K",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 176,
+    "f_total": 938
+  },
+  {
+    "sno": 694,
+    "roll_no": "1210305",
+    "name": "PAVITHRA B",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 205,
+    "f_total": 937
+  },
+  {
+    "sno": 695,
+    "roll_no": "5703524",
+    "name": "ABDUL SUFIYAN K",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 212,
+    "f_total": 937
+  },
+  {
+    "sno": 696,
+    "roll_no": "0842786",
+    "name": "SATISH KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 747,
+    "pt_marks": 190,
+    "f_total": 937
+  },
+  {
+    "sno": 697,
+    "roll_no": "2609101",
+    "name": "ATUL SINGH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 741,
+    "pt_marks": 196,
+    "f_total": 937
+  },
+  {
+    "sno": 698,
+    "roll_no": "1201215",
+    "name": "DHANESHWAR M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 193,
+    "f_total": 937
+  },
+  {
+    "sno": 699,
+    "roll_no": "1905727",
+    "name": "NIDHIN R H",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 177,
+    "f_total": 937
+  },
+  {
+    "sno": 700,
+    "roll_no": "1200404",
+    "name": "SABAREESHWARAN P",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 185,
+    "f_total": 937
+  },
+  {
+    "sno": 701,
+    "roll_no": "5905209",
+    "name": "AKSHARA CHAUHAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 193,
+    "f_total": 937
+  },
+  {
+    "sno": 702,
+    "roll_no": "6609630",
+    "name": "SURYAWANSHI SURAJ MANIKRAO",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 160,
+    "f_total": 937
+  },
+  {
+    "sno": 703,
+    "roll_no": "0116932",
+    "name": "PARMAR PRADIPBHAI KALABHAI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 777,
+    "pt_marks": 160,
+    "f_total": 937
+  },
+  {
+    "sno": 704,
+    "roll_no": "8000711",
+    "name": "HIMANSHU RAJ",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 764,
+    "pt_marks": 173,
+    "f_total": 937
+  },
+  {
+    "sno": 705,
+    "roll_no": "6317896",
+    "name": "SHINDE RAMESHWAR MAHADU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 164,
+    "f_total": 937
+  },
+  {
+    "sno": 706,
+    "roll_no": "3501205",
+    "name": "NADISH CHOUDHARY",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 180,
+    "f_total": 937
+  },
+  {
+    "sno": 707,
+    "roll_no": "8001915",
+    "name": "SUDHIR KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 165,
+    "f_total": 937
+  },
+  {
+    "sno": 708,
+    "roll_no": "2402117",
+    "name": "FAIRUZ FATHIMA M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 185,
+    "f_total": 937
+  },
+  {
+    "sno": 709,
+    "roll_no": "0103322",
+    "name": "PATEL MIHIRBHAI RAJENDRABHAI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 185,
+    "f_total": 937
+  },
+  {
+    "sno": 710,
+    "roll_no": "6102228",
+    "name": "TRIPTI KUMARI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 195,
+    "f_total": 937
+  },
+  {
+    "sno": 711,
+    "roll_no": "1134636",
+    "name": "PALLAV ROHIL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 799,
+    "pt_marks": 138,
+    "f_total": 937
+  },
+  {
+    "sno": 712,
+    "roll_no": "6313023",
+    "name": "VINAY VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 165,
+    "f_total": 937
+  },
+  {
+    "sno": 713,
+    "roll_no": "1904976",
+    "name": "MOHAMED HASHIM K",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 193,
+    "f_total": 937
+  },
+  {
+    "sno": 714,
+    "roll_no": "0811350",
+    "name": "PRACHI JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 741,
+    "pt_marks": 195,
+    "f_total": 936
+  },
+  {
+    "sno": 715,
+    "roll_no": "8202231",
+    "name": "ANGARAJU NAVEEN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 185,
+    "f_total": 936
+  },
+  {
+    "sno": 716,
+    "roll_no": "0858909",
+    "name": "ANOOP KUMAR GUPTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 193,
+    "f_total": 936
+  },
+  {
+    "sno": 717,
+    "roll_no": "0824139",
+    "name": "MOHIT MITTAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 170,
+    "f_total": 936
+  },
+  {
+    "sno": 718,
+    "roll_no": "1902416",
+    "name": "MUHAMMED SUHAIL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 182,
+    "f_total": 936
+  },
+  {
+    "sno": 719,
+    "roll_no": "6300052",
+    "name": "MANI KARAN SONI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 186,
+    "f_total": 936
+  },
+  {
+    "sno": 720,
+    "roll_no": "0323589",
+    "name": "PRAVEENA H T",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 171,
+    "f_total": 936
+  },
+  {
+    "sno": 721,
+    "roll_no": "3401682",
+    "name": "DWARKA GAADHI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 204,
+    "f_total": 936
+  },
+  {
+    "sno": 722,
+    "roll_no": "1103926",
+    "name": "ASHISH KUMAR SHARMA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 176,
+    "f_total": 936
+  },
+  {
+    "sno": 723,
+    "roll_no": "1202708",
+    "name": "ARULJOTHI R",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 185,
+    "f_total": 936
+  },
+  {
+    "sno": 724,
+    "roll_no": "1100397",
+    "name": "PRASHANT MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 174,
+    "f_total": 936
+  },
+  {
+    "sno": 725,
+    "roll_no": "0808211",
+    "name": "TANMAY KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 781,
+    "pt_marks": 155,
+    "f_total": 936
+  },
+  {
+    "sno": 726,
+    "roll_no": "0825217",
+    "name": "MRITUNJAY KUMAR GUPTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 179,
+    "f_total": 936
+  },
+  {
+    "sno": 727,
+    "roll_no": "6604480",
+    "name": "KADAM SUNIL SUBHASH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 198,
+    "f_total": 935
+  },
+  {
+    "sno": 728,
+    "roll_no": "1106993",
+    "name": "KUMARI ANSHU",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 162,
+    "f_total": 935
+  },
+  {
+    "sno": 729,
+    "roll_no": "0861020",
+    "name": "RAJ SINGH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 180,
+    "f_total": 935
+  },
+  {
+    "sno": 730,
+    "roll_no": "0814049",
+    "name": "ALANKRITA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 195,
+    "f_total": 935
+  },
+  {
+    "sno": 731,
+    "roll_no": "3526133",
+    "name": "AMANDEEP",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 195,
+    "f_total": 935
+  },
+  {
+    "sno": 732,
+    "roll_no": "0320437",
+    "name": "YATHISHA M A",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 184,
+    "f_total": 935
+  },
+  {
+    "sno": 733,
+    "roll_no": "6620003",
+    "name": "DEEPANSHU GEED",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 205,
+    "f_total": 935
+  },
+  {
+    "sno": 734,
+    "roll_no": "0322949",
+    "name": "SANDIP SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 151,
+    "f_total": 935
+  },
+  {
+    "sno": 735,
+    "roll_no": "0814079",
+    "name": "SAHIL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 780,
+    "pt_marks": 155,
+    "f_total": 935
+  },
+  {
+    "sno": 736,
+    "roll_no": "1211580",
+    "name": "HARISH K",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 146,
+    "f_total": 935
+  },
+  {
+    "sno": 737,
+    "roll_no": "1202317",
+    "name": "PRABHU N",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 165,
+    "f_total": 935
+  },
+  {
+    "sno": 738,
+    "roll_no": "1037193",
+    "name": "POTUPUREDDI BHARGAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 187,
+    "f_total": 935
+  },
+  {
+    "sno": 739,
+    "roll_no": "0318856",
+    "name": "BASAVARAJ M PATIL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 184,
+    "f_total": 934
+  },
+  {
+    "sno": 740,
+    "roll_no": "1208366",
+    "name": "VISHNOORAJA L",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 719,
+    "pt_marks": 215,
+    "f_total": 934
+  },
+  {
+    "sno": 741,
+    "roll_no": "0328051",
+    "name": "THOUSIF ULLA KHAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 190,
+    "f_total": 934
+  },
+  {
+    "sno": 742,
+    "roll_no": "0506919",
+    "name": "BHALE PREETAMKUMAR BABURAO",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 755,
+    "pt_marks": 179,
+    "f_total": 934
+  },
+  {
+    "sno": 743,
+    "roll_no": "1907064",
+    "name": "SHIYAD",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 734,
+    "pt_marks": 200,
+    "f_total": 934
+  },
+  {
+    "sno": 744,
+    "roll_no": "6409799",
+    "name": "MANISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 744,
+    "pt_marks": 190,
+    "f_total": 934
+  },
+  {
+    "sno": 745,
+    "roll_no": "1911553",
+    "name": "NANDANA J S",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 779,
+    "pt_marks": 155,
+    "f_total": 934
+  },
+  {
+    "sno": 746,
+    "roll_no": "0403881",
+    "name": "SUMIT KUMAR SHAH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 784,
+    "pt_marks": 150,
+    "f_total": 934
+  },
+  {
+    "sno": 747,
+    "roll_no": "3408593",
+    "name": "AKASH JAGGI",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 741,
+    "pt_marks": 193,
+    "f_total": 934
+  },
+  {
+    "sno": 748,
+    "roll_no": "1033896",
+    "name": "PUDARI RAHUL",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 185,
+    "f_total": 934
+  },
+  {
+    "sno": 749,
+    "roll_no": "1910413",
+    "name": "KAVYA KRISHNAN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 165,
+    "f_total": 934
+  },
+  {
+    "sno": 750,
+    "roll_no": "5816820",
+    "name": "KARAN",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 180,
+    "f_total": 934
+  },
+  {
+    "sno": 751,
+    "roll_no": "7807520",
+    "name": "NITIN MODI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 173,
+    "f_total": 934
+  },
+  {
+    "sno": 752,
+    "roll_no": "5301996",
+    "name": "RAKSHIT PAURWAL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 723,
+    "pt_marks": 210,
+    "f_total": 933
+  },
+  {
+    "sno": 753,
+    "roll_no": "0415796",
+    "name": "ADITYA DHIMAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 195,
+    "f_total": 933
+  },
+  {
+    "sno": 754,
+    "roll_no": "0849424",
+    "name": "DESHMUKH RAJASHREE SHANTARAM",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 761,
+    "pt_marks": 172,
+    "f_total": 933
+  },
+  {
+    "sno": 755,
+    "roll_no": "8001231",
+    "name": "CHIRANJEEVI KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 182,
+    "f_total": 933
+  },
+  {
+    "sno": 756,
+    "roll_no": "0406548",
+    "name": "RUPAL BAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 201,
+    "f_total": 933
+  },
+  {
+    "sno": 757,
+    "roll_no": "1133309",
+    "name": "ASHISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 773,
+    "pt_marks": 160,
+    "f_total": 933
+  },
+  {
+    "sno": 758,
+    "roll_no": "0802984",
+    "name": "ROHAN JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 165,
+    "f_total": 933
+  },
+  {
+    "sno": 759,
+    "roll_no": "7806272",
+    "name": "AYUSH BHADORIYA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 195,
+    "f_total": 933
+  },
+  {
+    "sno": 760,
+    "roll_no": "0620787",
+    "name": "KIRTI CHOWDHURY",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 190,
+    "f_total": 933
+  },
+  {
+    "sno": 761,
+    "roll_no": "1113667",
+    "name": "APEKSH RAJ JAKHAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 165,
+    "f_total": 933
+  },
+  {
+    "sno": 762,
+    "roll_no": "1302208",
+    "name": "THAKRE CHETAN RAMESHRAO",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 185,
+    "f_total": 933
+  },
+  {
+    "sno": 763,
+    "roll_no": "3403061",
+    "name": "KOH E SAFA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 747,
+    "pt_marks": 186,
+    "f_total": 933
+  },
+  {
+    "sno": 764,
+    "roll_no": "0619109",
+    "name": "SANA AZMI",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 185,
+    "f_total": 933
+  },
+  {
+    "sno": 765,
+    "roll_no": "0316510",
+    "name": "R SRIKANTH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 168,
+    "f_total": 933
+  },
+  {
+    "sno": 766,
+    "roll_no": "3512419",
+    "name": "ABHISHEK MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 165,
+    "f_total": 933
+  },
+  {
+    "sno": 767,
+    "roll_no": "1302521",
+    "name": "PRANJALI MESHRAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 193,
+    "f_total": 933
+  },
+  {
+    "sno": 768,
+    "roll_no": "1032761",
+    "name": "KUMMARI SRAVAN KUMAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 789,
+    "pt_marks": 144,
+    "f_total": 933
+  },
+  {
+    "sno": 769,
+    "roll_no": "6312057",
+    "name": "PRIYA YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 179,
+    "f_total": 933
+  },
+  {
+    "sno": 770,
+    "roll_no": "1209478",
+    "name": "SIVA PRIYADHARSHINI G",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 759,
+    "pt_marks": 174,
+    "f_total": 933
+  },
+  {
+    "sno": 771,
+    "roll_no": "5819812",
+    "name": "MUSKAN VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 175,
+    "f_total": 932
+  },
+  {
+    "sno": 772,
+    "roll_no": "4903059",
+    "name": "ROUNAK AGRAWAL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 720,
+    "pt_marks": 212,
+    "f_total": 932
+  },
+  {
+    "sno": 773,
+    "roll_no": "4002952",
+    "name": "RESHMA M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 179,
+    "f_total": 932
+  },
+  {
+    "sno": 774,
+    "roll_no": "1211891",
+    "name": "S B WALTER SYLESH",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 176,
+    "f_total": 932
+  },
+  {
+    "sno": 775,
+    "roll_no": "1101292",
+    "name": "PRERNA YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 201,
+    "f_total": 932
+  },
+  {
+    "sno": 776,
+    "roll_no": "6405475",
+    "name": "JEET KUMAR BHUKAL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 195,
+    "f_total": 932
+  },
+  {
+    "sno": 777,
+    "roll_no": "0904902",
+    "name": "BHASWATA SAIKIA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 180,
+    "f_total": 932
+  },
+  {
+    "sno": 778,
+    "roll_no": "1215491",
+    "name": "SUBRAMANIABHARATHI M",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 179,
+    "f_total": 932
+  },
+  {
+    "sno": 779,
+    "roll_no": "1127266",
+    "name": "HIMANSHU VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 193,
+    "f_total": 932
+  },
+  {
+    "sno": 780,
+    "roll_no": "7801211",
+    "name": "ANKUSH PATIDAR",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 179,
+    "f_total": 932
+  },
+  {
+    "sno": 781,
+    "roll_no": "1215752",
+    "name": "PRAVEENKUMAR K",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 736,
+    "pt_marks": 196,
+    "f_total": 932
+  },
+  {
+    "sno": 782,
+    "roll_no": "6419518",
+    "name": "SNEHA YADAV",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 178,
+    "f_total": 932
+  },
+  {
+    "sno": 783,
+    "roll_no": "0235263",
+    "name": "SAURABH GUPTA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 201,
+    "f_total": 931
+  },
+  {
+    "sno": 784,
+    "roll_no": "7504249",
+    "name": "MADHAN VARMA P",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 185,
+    "f_total": 931
+  },
+  {
+    "sno": 785,
+    "roll_no": "0818545",
+    "name": "SACHIN VERMA",
+    "comm": "OBC",
+    "pwbd": "",
+    "w_total": 741,
+    "pt_marks": 190,
+    "f_total": 931
+  },
+  {
+    "sno": 786,
+    "roll_no": "0310177",
+    "name": "ANIRUDH KATTIMANI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 165,
+    "f_total": 931
+  },
+  {
+    "sno": 787,
+    "roll_no": "0225024",
+    "name": "PRAKHAR SHUKLA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 766,
+    "pt_marks": 165,
+    "f_total": 931
+  },
+  {
+    "sno": 788,
+    "roll_no": "6502320",
+    "name": "MANISH SHIVAJI ZENDE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 171,
+    "f_total": 931
+  },
+  {
+    "sno": 789,
+    "roll_no": "1543182",
+    "name": "AKASH KUMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 193,
+    "f_total": 931
+  },
+  {
+    "sno": 790,
+    "roll_no": "5200876",
+    "name": "JAI PARMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 776,
+    "pt_marks": 155,
+    "f_total": 931
+  },
+  {
+    "sno": 791,
+    "roll_no": "1522636",
+    "name": "SAHIL KATARIA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 745,
+    "pt_marks": 185,
+    "f_total": 930
+  },
+  {
+    "sno": 792,
+    "roll_no": "5811915",
+    "name": "GAURAV JAT",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 180,
+    "f_total": 930
+  },
+  {
+    "sno": 793,
+    "roll_no": "1035383",
+    "name": "DAINAMPELLY PRAVEEN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 200,
+    "f_total": 930
+  },
+  {
+    "sno": 794,
+    "roll_no": "1130051",
+    "name": "JITENDRA MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 193,
+    "f_total": 930
+  },
+  {
+    "sno": 795,
+    "roll_no": "0706941",
+    "name": "GOPINATH SAHOO",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 751,
+    "pt_marks": 179,
+    "f_total": 930
+  },
+  {
+    "sno": 796,
+    "roll_no": "6801404",
+    "name": "PAVITRA MISHRA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 754,
+    "pt_marks": 176,
+    "f_total": 930
+  },
+  {
+    "sno": 797,
+    "roll_no": "6904732",
+    "name": "UJJAWAL JAIN",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 765,
+    "pt_marks": 165,
+    "f_total": 930
+  },
+  {
+    "sno": 798,
+    "roll_no": "7813852",
+    "name": "HRITIK DAUNE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 734,
+    "pt_marks": 195,
+    "f_total": 929
+  },
+  {
+    "sno": 799,
+    "roll_no": "0839362",
+    "name": "ANSHUL AGRAWAL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 769,
+    "pt_marks": 160,
+    "f_total": 929
+  },
+  {
+    "sno": 800,
+    "roll_no": "0844910",
+    "name": "TH VAPANI JOHN",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 170,
+    "f_total": 928
+  },
+  {
+    "sno": 801,
+    "roll_no": "0607049",
+    "name": "RAUNAK SHARMA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 186,
+    "f_total": 928
+  },
+  {
+    "sno": 802,
+    "roll_no": "0813654",
+    "name": "SHUBHAM GAUTAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 189,
+    "f_total": 928
+  },
+  {
+    "sno": 803,
+    "roll_no": "6301671",
+    "name": "AKASH AGARWAL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 165,
+    "f_total": 928
+  },
+  {
+    "sno": 804,
+    "roll_no": "3515860",
+    "name": "JITENDER CHANDEL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 170,
+    "f_total": 928
+  },
+  {
+    "sno": 805,
+    "roll_no": "1911264",
+    "name": "SHALU JOSEPH",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 753,
+    "pt_marks": 175,
+    "f_total": 928
+  },
+  {
+    "sno": 806,
+    "roll_no": "7602434",
+    "name": "KORAPOTHULA SREEKAR RAJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 179,
+    "f_total": 928
+  },
+  {
+    "sno": 807,
+    "roll_no": "5915482",
+    "name": "SHIVANI TYAGI",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 160,
+    "f_total": 928
+  },
+  {
+    "sno": 808,
+    "roll_no": "6421442",
+    "name": "HEMANT",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 783,
+    "pt_marks": 145,
+    "f_total": 928
+  },
+  {
+    "sno": 809,
+    "roll_no": "5915026",
+    "name": "VANSHIKA BHAGAT",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 733,
+    "pt_marks": 195,
+    "f_total": 928
+  },
+  {
+    "sno": 810,
+    "roll_no": "6419446",
+    "name": "SHUBHAM JHA",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 768,
+    "pt_marks": 160,
+    "f_total": 928
+  },
+  {
+    "sno": 811,
+    "roll_no": "3409679",
+    "name": "YASSAR AHMED BHATTI",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 190,
+    "f_total": 927
+  },
+  {
+    "sno": 812,
+    "roll_no": "6405750",
+    "name": "ROJEKAR BHIKAN JAGAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 756,
+    "pt_marks": 171,
+    "f_total": 927
+  },
+  {
+    "sno": 813,
+    "roll_no": "0111561",
+    "name": "SNEH PATEL",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 188,
+    "f_total": 927
+  },
+  {
+    "sno": 814,
+    "roll_no": "0804838",
+    "name": "JAISH KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 772,
+    "pt_marks": 155,
+    "f_total": 927
+  },
+  {
+    "sno": 815,
+    "roll_no": "0311143",
+    "name": "KARAN KUMAR",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 165,
+    "f_total": 927
+  },
+  {
+    "sno": 816,
+    "roll_no": "4904997",
+    "name": "ANKIT SAKNI",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 189,
+    "f_total": 926
+  },
+  {
+    "sno": 817,
+    "roll_no": "0506705",
+    "name": "PRATHAMESH DILIP SHINDE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 771,
+    "pt_marks": 155,
+    "f_total": 926
+  },
+  {
+    "sno": 818,
+    "roll_no": "0826037",
+    "name": "AMAN KASHYAP",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 195,
+    "f_total": 926
+  },
+  {
+    "sno": 819,
+    "roll_no": "6310750",
+    "name": "PEEYUSH DUBEY",
+    "comm": "EWS",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 201,
+    "f_total": 926
+  },
+  {
+    "sno": 820,
+    "roll_no": "3402033",
+    "name": "ABHISHEK KUMAR DHYAWANA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 201,
+    "f_total": 926
+  },
+  {
+    "sno": 821,
+    "roll_no": "1202532",
+    "name": "NISHANTH T",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 176,
+    "f_total": 926
+  },
+  {
+    "sno": 822,
+    "roll_no": "1414454",
+    "name": "SAUMYA GARBYAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 201,
+    "f_total": 926
+  },
+  {
+    "sno": 823,
+    "roll_no": "1006955",
+    "name": "ESLAVATH SRI RAM HARSHA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 175,
+    "f_total": 926
+  },
+  {
+    "sno": 824,
+    "roll_no": "4400209",
+    "name": "RAHUL MOIRANGTHEM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 195,
+    "f_total": 925
+  },
+  {
+    "sno": 825,
+    "roll_no": "2639937",
+    "name": "SWARNIM",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 752,
+    "pt_marks": 173,
+    "f_total": 925
+  },
+  {
+    "sno": 826,
+    "roll_no": "6311357",
+    "name": "ANKIT",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 765,
+    "pt_marks": 160,
+    "f_total": 925
+  },
+  {
+    "sno": 827,
+    "roll_no": "1130957",
+    "name": "SATYENDRA KUMAR MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 175,
+    "f_total": 924
+  },
+  {
+    "sno": 828,
+    "roll_no": "5901037",
+    "name": "PULKITA ANJANA GOPAL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 154,
+    "f_total": 924
+  },
+  {
+    "sno": 829,
+    "roll_no": "0103205",
+    "name": "JADAV SAGAR HRISHIKESHBHAI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 745,
+    "pt_marks": 179,
+    "f_total": 924
+  },
+  {
+    "sno": 830,
+    "roll_no": "0111310",
+    "name": "VIREN DIPAKKUMAR PARMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 733,
+    "pt_marks": 190,
+    "f_total": 923
+  },
+  {
+    "sno": 831,
+    "roll_no": "6623493",
+    "name": "CHANDOLKAR RAHUL VITTHALRAO",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 193,
+    "f_total": 923
+  },
+  {
+    "sno": 832,
+    "roll_no": "3401291",
+    "name": "GHULAM HAIDER",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 171,
+    "f_total": 923
+  },
+  {
+    "sno": 833,
+    "roll_no": "0806346",
+    "name": "SHALINI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 190,
+    "f_total": 922
+  },
+  {
+    "sno": 834,
+    "roll_no": "2613080",
+    "name": "RISHABH KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 184,
+    "f_total": 922
+  },
+  {
+    "sno": 835,
+    "roll_no": "0843863",
+    "name": "ABHISHEK SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 729,
+    "pt_marks": 193,
+    "f_total": 922
+  },
+  {
+    "sno": 836,
+    "roll_no": "1107557",
+    "name": "RISHIKA ATAL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 729,
+    "pt_marks": 193,
+    "f_total": 922
+  },
+  {
+    "sno": 837,
+    "roll_no": "1000230",
+    "name": "EADULA VEGINI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 710,
+    "pt_marks": 212,
+    "f_total": 922
+  },
+  {
+    "sno": 838,
+    "roll_no": "0841034",
+    "name": "LAXMAN MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 757,
+    "pt_marks": 165,
+    "f_total": 922
+  },
+  {
+    "sno": 839,
+    "roll_no": "1104102",
+    "name": "ASHA KUMARI MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 185,
+    "f_total": 922
+  },
+  {
+    "sno": 840,
+    "roll_no": "0116070",
+    "name": "RATHOD NARENDRABHAI THAKARSHIBHAI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 173,
+    "f_total": 922
+  },
+  {
+    "sno": 841,
+    "roll_no": "3901256",
+    "name": "PANKAJ MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 749,
+    "pt_marks": 172,
+    "f_total": 921
+  },
+  {
+    "sno": 842,
+    "roll_no": "6414744",
+    "name": "ANKIT KUMAR SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 736,
+    "pt_marks": 185,
+    "f_total": 921
+  },
+  {
+    "sno": 843,
+    "roll_no": "1124158",
+    "name": "AKSHITA GHUSINGHA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 195,
+    "f_total": 920
+  },
+  {
+    "sno": 844,
+    "roll_no": "8800172",
+    "name": "SANJEEV KUMAR",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 736,
+    "pt_marks": 184,
+    "f_total": 920
+  },
+  {
+    "sno": 845,
+    "roll_no": "5918181",
+    "name": "VIVEK KATARIA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 758,
+    "pt_marks": 162,
+    "f_total": 920
+  },
+  {
+    "sno": 846,
+    "roll_no": "0819464",
+    "name": "PUNISHA KUMARI KARDAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 190,
+    "f_total": 920
+  },
+  {
+    "sno": 847,
+    "roll_no": "1143357",
+    "name": "NITISH KUMAR",
+    "comm": "OBC",
+    "pwbd": "PwBD-1",
+    "w_total": 755,
+    "pt_marks": 165,
+    "f_total": 920
+  },
+  {
+    "sno": 848,
+    "roll_no": "1116462",
+    "name": "ABHISHEK BAINADA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 177,
+    "f_total": 919
+  },
+  {
+    "sno": 849,
+    "roll_no": "1304986",
+    "name": "PISADE HEMKRUSHNA PREMLAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 724,
+    "pt_marks": 195,
+    "f_total": 919
+  },
+  {
+    "sno": 850,
+    "roll_no": "0815351",
+    "name": "ARYENDRA KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 760,
+    "pt_marks": 159,
+    "f_total": 919
+  },
+  {
+    "sno": 851,
+    "roll_no": "1410458",
+    "name": "AYUSH SEMWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 171,
+    "f_total": 919
+  },
+  {
+    "sno": 852,
+    "roll_no": "0862803",
+    "name": "MANSI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 182,
+    "f_total": 919
+  },
+  {
+    "sno": 853,
+    "roll_no": "0838230",
+    "name": "PARDHUMAN SETH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 724,
+    "pt_marks": 194,
+    "f_total": 918
+  },
+  {
+    "sno": 854,
+    "roll_no": "1116785",
+    "name": "SNEHA MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 712,
+    "pt_marks": 206,
+    "f_total": 918
+  },
+  {
+    "sno": 855,
+    "roll_no": "0227287",
+    "name": "NIVEDITA CHANDRA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 179,
+    "f_total": 918
+  },
+  {
+    "sno": 856,
+    "roll_no": "3410986",
+    "name": "PANKAJ KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 736,
+    "pt_marks": 182,
+    "f_total": 918
+  },
+  {
+    "sno": 857,
+    "roll_no": "0810447",
+    "name": "VIKASH MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 711,
+    "pt_marks": 206,
+    "f_total": 917
+  },
+  {
+    "sno": 858,
+    "roll_no": "6601646",
+    "name": "ANAND MAITREYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 179,
+    "f_total": 917
+  },
+  {
+    "sno": 859,
+    "roll_no": "6907227",
+    "name": "ADITI SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 762,
+    "pt_marks": 155,
+    "f_total": 917
+  },
+  {
+    "sno": 860,
+    "roll_no": "1913151",
+    "name": "MOHAMED SHEZIN C P",
+    "comm": "",
+    "pwbd": "PwBD-1",
+    "w_total": 757,
+    "pt_marks": 160,
+    "f_total": 917
+  },
+  {
+    "sno": 861,
+    "roll_no": "5900700",
+    "name": "MANJUL RAJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 726,
+    "pt_marks": 190,
+    "f_total": 916
+  },
+  {
+    "sno": 862,
+    "roll_no": "6303801",
+    "name": "SHUBHAM VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 165,
+    "f_total": 916
+  },
+  {
+    "sno": 863,
+    "roll_no": "0813699",
+    "name": "RAJURKAR ATUL ANIL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 168,
+    "f_total": 916
+  },
+  {
+    "sno": 864,
+    "roll_no": "1105384",
+    "name": "LALIT JAREDA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 165,
+    "f_total": 916
+  },
+  {
+    "sno": 865,
+    "roll_no": "6604066",
+    "name": "SANGALE ROHIT NARESH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 184,
+    "f_total": 916
+  },
+  {
+    "sno": 866,
+    "roll_no": "7801916",
+    "name": "SHIVANSU KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 726,
+    "pt_marks": 190,
+    "f_total": 916
+  },
+  {
+    "sno": 867,
+    "roll_no": "0115561",
+    "name": "RAJPAL PANTH VINODBHAI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 176,
+    "f_total": 916
+  },
+  {
+    "sno": 868,
+    "roll_no": "0858023",
+    "name": "LIANGOUSANG VUALNAM",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 184,
+    "f_total": 916
+  },
+  {
+    "sno": 869,
+    "roll_no": "3402386",
+    "name": "MOHD AJAZ UL REHMAN",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 721,
+    "pt_marks": 195,
+    "f_total": 916
+  },
+  {
+    "sno": 870,
+    "roll_no": "1134730",
+    "name": "SANJAY RAJ MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 728,
+    "pt_marks": 187,
+    "f_total": 915
+  },
+  {
+    "sno": 871,
+    "roll_no": "5201051",
+    "name": "SAURABH RAI RATHORE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 722,
+    "pt_marks": 193,
+    "f_total": 915
+  },
+  {
+    "sno": 872,
+    "roll_no": "0833602",
+    "name": "ANSHUL CHAUDHARY",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 735,
+    "pt_marks": 179,
+    "f_total": 914
+  },
+  {
+    "sno": 873,
+    "roll_no": "0818382",
+    "name": "ANSHUL SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 719,
+    "pt_marks": 195,
+    "f_total": 914
+  },
+  {
+    "sno": 874,
+    "roll_no": "1131121",
+    "name": "MOHIT KUMAR MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 176,
+    "f_total": 914
+  },
+  {
+    "sno": 875,
+    "roll_no": "2607495",
+    "name": "ARPIT RITURAJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 717,
+    "pt_marks": 197,
+    "f_total": 914
+  },
+  {
+    "sno": 876,
+    "roll_no": "1134686",
+    "name": "DEEPTI VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 184,
+    "f_total": 914
+  },
+  {
+    "sno": 877,
+    "roll_no": "2627417",
+    "name": "SHAILESH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 711,
+    "pt_marks": 203,
+    "f_total": 914
+  },
+  {
+    "sno": 878,
+    "roll_no": "1111053",
+    "name": "LOKENDRA KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 742,
+    "pt_marks": 172,
+    "f_total": 914
+  },
+  {
+    "sno": 879,
+    "roll_no": "1109316",
+    "name": "NARENDRA MATHURIYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 752,
+    "pt_marks": 162,
+    "f_total": 914
+  },
+  {
+    "sno": 880,
+    "roll_no": "0710970",
+    "name": "CHANDRASHEKHAR",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 743,
+    "pt_marks": 171,
+    "f_total": 914
+  },
+  {
+    "sno": 881,
+    "roll_no": "5201728",
+    "name": "RAHUL SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 175,
+    "f_total": 913
+  },
+  {
+    "sno": 882,
+    "roll_no": "5818548",
+    "name": "VIVEK KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 175,
+    "f_total": 913
+  },
+  {
+    "sno": 883,
+    "roll_no": "0805131",
+    "name": "SAUMYA MEHRA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 176,
+    "f_total": 913
+  },
+  {
+    "sno": 884,
+    "roll_no": "0816407",
+    "name": "ANURAG CHAUDHARY",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 728,
+    "pt_marks": 185,
+    "f_total": 913
+  },
+  {
+    "sno": 885,
+    "roll_no": "0841503",
+    "name": "VASU MAHALWAN",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 748,
+    "pt_marks": 165,
+    "f_total": 913
+  },
+  {
+    "sno": 886,
+    "roll_no": "1804050",
+    "name": "AZHAR ASIF KHAN",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 732,
+    "pt_marks": 181,
+    "f_total": 913
+  },
+  {
+    "sno": 887,
+    "roll_no": "0838971",
+    "name": "SHREY VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 162,
+    "f_total": 913
+  },
+  {
+    "sno": 888,
+    "roll_no": "1403957",
+    "name": "HIMANSHU DIWAKAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 763,
+    "pt_marks": 150,
+    "f_total": 913
+  },
+  {
+    "sno": 889,
+    "roll_no": "0809288",
+    "name": "PIYUSH MAURYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 723,
+    "pt_marks": 190,
+    "f_total": 913
+  },
+  {
+    "sno": 890,
+    "roll_no": "7102599",
+    "name": "PRANJAL BAYLA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 728,
+    "pt_marks": 184,
+    "f_total": 912
+  },
+  {
+    "sno": 891,
+    "roll_no": "1407867",
+    "name": "LAVANYA SP",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 725,
+    "pt_marks": 187,
+    "f_total": 912
+  },
+  {
+    "sno": 892,
+    "roll_no": "0863267",
+    "name": "LALIT KUMAR MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 733,
+    "pt_marks": 179,
+    "f_total": 912
+  },
+  {
+    "sno": 893,
+    "roll_no": "0826499",
+    "name": "ANNIELA SHERPA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 712,
+    "pt_marks": 200,
+    "f_total": 912
+  },
+  {
+    "sno": 894,
+    "roll_no": "1142284",
+    "name": "ANOOP MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 162,
+    "f_total": 912
+  },
+  {
+    "sno": 895,
+    "roll_no": "1102594",
+    "name": "SHYAM SUNDER",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 182,
+    "f_total": 912
+  },
+  {
+    "sno": 896,
+    "roll_no": "1111867",
+    "name": "KAUSHIK PADUA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 745,
+    "pt_marks": 166,
+    "f_total": 911
+  },
+  {
+    "sno": 897,
+    "roll_no": "0610931",
+    "name": "RISHITA DAS",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 738,
+    "pt_marks": 173,
+    "f_total": 911
+  },
+  {
+    "sno": 898,
+    "roll_no": "0116883",
+    "name": "REVAR RAHULKUMAR KISHORBHAI",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 711,
+    "pt_marks": 200,
+    "f_total": 911
+  },
+  {
+    "sno": 899,
+    "roll_no": "0812485",
+    "name": "NISHANT KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 740,
+    "pt_marks": 171,
+    "f_total": 911
+  },
+  {
+    "sno": 900,
+    "roll_no": "0324829",
+    "name": "BANOTHU BHARATH KUMAR",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 716,
+    "pt_marks": 195,
+    "f_total": 911
+  },
+  {
+    "sno": 901,
+    "roll_no": "5602375",
+    "name": "PRAVEEN KUMAR T",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 718,
+    "pt_marks": 193,
+    "f_total": 911
+  },
+  {
+    "sno": 902,
+    "roll_no": "1129390",
+    "name": "SIDDHARTH KUMAR MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 718,
+    "pt_marks": 193,
+    "f_total": 911
+  },
+  {
+    "sno": 903,
+    "roll_no": "4401227",
+    "name": "NINGTHOUJAM RISHIKANT SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 723,
+    "pt_marks": 188,
+    "f_total": 911
+  },
+  {
+    "sno": 904,
+    "roll_no": "0801389",
+    "name": "SONAM JORWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 728,
+    "pt_marks": 182,
+    "f_total": 910
+  },
+  {
+    "sno": 905,
+    "roll_no": "6300770",
+    "name": "SAHIL",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 179,
+    "f_total": 910
+  },
+  {
+    "sno": 906,
+    "roll_no": "6305447",
+    "name": "SIDDHARTH RAO GAUTAM",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 770,
+    "pt_marks": 140,
+    "f_total": 910
+  },
+  {
+    "sno": 907,
+    "roll_no": "5913849",
+    "name": "MANAS MANU",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 737,
+    "pt_marks": 173,
+    "f_total": 910
+  },
+  {
+    "sno": 908,
+    "roll_no": "1035611",
+    "name": "KATTA PRATHYUSHA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 750,
+    "pt_marks": 160,
+    "f_total": 910
+  },
+  {
+    "sno": 909,
+    "roll_no": "6309881",
+    "name": "LAVESH VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 730,
+    "pt_marks": 179,
+    "f_total": 909
+  },
+  {
+    "sno": 910,
+    "roll_no": "1103311",
+    "name": "SATPAL MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 747,
+    "pt_marks": 162,
+    "f_total": 909
+  },
+  {
+    "sno": 911,
+    "roll_no": "3518115",
+    "name": "NIRBHAY KUMAR",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 702,
+    "pt_marks": 206,
+    "f_total": 908
+  },
+  {
+    "sno": 912,
+    "roll_no": "1301439",
+    "name": "BORKAR SURESH LILADHARRAO",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 721,
+    "pt_marks": 187,
+    "f_total": 908
+  },
+  {
+    "sno": 913,
+    "roll_no": "6621386",
+    "name": "PRERANA KAILAS KHAWLE",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 710,
+    "pt_marks": 198,
+    "f_total": 908
+  },
+  {
+    "sno": 914,
+    "roll_no": "6901201",
+    "name": "AYUSHI SIJERIA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 728,
+    "pt_marks": 179,
+    "f_total": 907
+  },
+  {
+    "sno": 915,
+    "roll_no": "6316646",
+    "name": "TANIYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 701,
+    "pt_marks": 206,
+    "f_total": 907
+  },
+  {
+    "sno": 916,
+    "roll_no": "1026376",
+    "name": "S KAVYA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 723,
+    "pt_marks": 184,
+    "f_total": 907
+  },
+  {
+    "sno": 917,
+    "roll_no": "5917968",
+    "name": "DEVYANI SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 176,
+    "f_total": 907
+  },
+  {
+    "sno": 918,
+    "roll_no": "4801882",
+    "name": "ZING MESSAR",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 176,
+    "f_total": 907
+  },
+  {
+    "sno": 919,
+    "roll_no": "1131765",
+    "name": "NILESH GHUSINGA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 155,
+    "f_total": 906
+  },
+  {
+    "sno": 920,
+    "roll_no": "6310212",
+    "name": "GOGULA RAJASEKHAR",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 716,
+    "pt_marks": 190,
+    "f_total": 906
+  },
+  {
+    "sno": 921,
+    "roll_no": "6312353",
+    "name": "MANOJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 727,
+    "pt_marks": 179,
+    "f_total": 906
+  },
+  {
+    "sno": 922,
+    "roll_no": "0820179",
+    "name": "ASHWANI KUMAR SAROJ",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 733,
+    "pt_marks": 173,
+    "f_total": 906
+  },
+  {
+    "sno": 923,
+    "roll_no": "2612364",
+    "name": "KSHITIJ SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 735,
+    "pt_marks": 171,
+    "f_total": 906
+  },
+  {
+    "sno": 924,
+    "roll_no": "1117893",
+    "name": "GAURAV VERMA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 751,
+    "pt_marks": 155,
+    "f_total": 906
+  },
+  {
+    "sno": 925,
+    "roll_no": "0304858",
+    "name": "NEHA",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 719,
+    "pt_marks": 187,
+    "f_total": 906
+  },
+  {
+    "sno": 926,
+    "roll_no": "0507399",
+    "name": "BENDHARI PRANAV PRASHANT",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 746,
+    "pt_marks": 160,
+    "f_total": 906
+  },
+  {
+    "sno": 927,
+    "roll_no": "1128992",
+    "name": "ADITYA KUMAR SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 718,
+    "pt_marks": 187,
+    "f_total": 905
+  },
+  {
+    "sno": 928,
+    "roll_no": "3525312",
+    "name": "AJAY SANDHU",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 715,
+    "pt_marks": 190,
+    "f_total": 905
+  },
+  {
+    "sno": 929,
+    "roll_no": "1133278",
+    "name": "SHUBHAM MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 726,
+    "pt_marks": 179,
+    "f_total": 905
+  },
+  {
+    "sno": 930,
+    "roll_no": "7905562",
+    "name": "TANISHA SINGH",
+    "comm": "SC",
+    "pwbd": "",
+    "w_total": 745,
+    "pt_marks": 160,
+    "f_total": 905
+  },
+  {
+    "sno": 931,
+    "roll_no": "0812405",
+    "name": "HARIMOHAN MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 694,
+    "pt_marks": 210,
+    "f_total": 904
+  },
+  {
+    "sno": 932,
+    "roll_no": "1114943",
+    "name": "JAGDISH PRASAD KHOKER",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 706,
+    "pt_marks": 198,
+    "f_total": 904
+  },
+  {
+    "sno": 933,
+    "roll_no": "1140197",
+    "name": "GARGI MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 711,
+    "pt_marks": 193,
+    "f_total": 904
+  },
+  {
+    "sno": 934,
+    "roll_no": "1404931",
+    "name": "AASTHA SINGH",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 173,
+    "f_total": 904
+  },
+  {
+    "sno": 935,
+    "roll_no": "1103725",
+    "name": "KALPANA MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 739,
+    "pt_marks": 165,
+    "f_total": 904
+  },
+  {
+    "sno": 936,
+    "roll_no": "3409886",
+    "name": "MOHD SARFRAZ CHOUDHARY",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 713,
+    "pt_marks": 190,
+    "f_total": 903
+  },
+  {
+    "sno": 937,
+    "roll_no": "5820466",
+    "name": "PARAS BHATIA",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 753,
+    "pt_marks": 150,
+    "f_total": 903
+  },
+  {
+    "sno": 938,
+    "roll_no": "1141275",
+    "name": "VINIT JAKHEWAL",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 733,
+    "pt_marks": 170,
+    "f_total": 903
+  },
+  {
+    "sno": 939,
+    "roll_no": "1041100",
+    "name": "JEETHENDER NAIK GUGULOTHU",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 171,
+    "f_total": 902
+  },
+  {
+    "sno": 940,
+    "roll_no": "0808531",
+    "name": "LOKESH MEENA",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 731,
+    "pt_marks": 171,
+    "f_total": 902
+  },
+  {
+    "sno": 941,
+    "roll_no": "6602505",
+    "name": "AHIRE ANIKET SHARAD",
+    "comm": "ST",
+    "pwbd": "",
+    "w_total": 707,
+    "pt_marks": 195,
+    "f_total": 902
+  },
+  {
+    "sno": 942,
+    "roll_no": "1224289",
+    "name": "ABDULLA AFRIDH A",
+    "comm": "OBC",
+    "pwbd": "PwBD-5",
+    "w_total": 722,
+    "pt_marks": 155,
+    "f_total": 877
+  },
+  {
+    "sno": 943,
+    "roll_no": "2639935",
+    "name": "SURAJ TIWARI",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 699,
+    "pt_marks": 170,
+    "f_total": 869
+  },
+  {
+    "sno": 944,
+    "roll_no": "6906655",
+    "name": "SWADESH PRATAP SINGH",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 679,
+    "pt_marks": 182,
+    "f_total": 861
+  },
+  {
+    "sno": 945,
+    "roll_no": "0102234",
+    "name": "OM PATEL",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 717,
+    "pt_marks": 140,
+    "f_total": 857
+  },
+  {
+    "sno": 946,
+    "roll_no": "4902027",
+    "name": "SANJAY DAHARIYA",
+    "comm": "SC",
+    "pwbd": "PwBD-5",
+    "w_total": 681,
+    "pt_marks": 172,
+    "f_total": 853
+  },
+  {
+    "sno": 947,
+    "roll_no": "0804705",
+    "name": "AYUSHI GUPTA",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 662,
+    "pt_marks": 173,
+    "f_total": 835
+  },
+  {
+    "sno": 948,
+    "roll_no": "6630400",
+    "name": "RENUKA DINESH KEKAN",
+    "comm": "OBC",
+    "pwbd": "PwBD-3",
+    "w_total": 673,
+    "pt_marks": 159,
+    "f_total": 832
+  },
+  {
+    "sno": 949,
+    "roll_no": "1417534",
+    "name": "LALIT KUMAR",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 674,
+    "pt_marks": 153,
+    "f_total": 827
+  },
+  {
+    "sno": 950,
+    "roll_no": "1001778",
+    "name": "ADITYA MUKHERJEE BEHERA",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 635,
+    "pt_marks": 187,
+    "f_total": 822
+  },
+  {
+    "sno": 951,
+    "roll_no": "0801269",
+    "name": "DEEPAK SHARMA",
+    "comm": "",
+    "pwbd": "PwBD-3",
+    "w_total": 637,
+    "pt_marks": 168,
+    "f_total": 805
+  },
+  {
+    "sno": 952,
+    "roll_no": "4104951",
+    "name": "AASHVI VAIDSEN",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 654,
+    "pt_marks": 151,
+    "f_total": 805
+  },
+  {
+    "sno": 953,
+    "roll_no": "1211432",
+    "name": "SANJAY S",
+    "comm": "OBC",
+    "pwbd": "PwBD-3",
+    "w_total": 656,
+    "pt_marks": 149,
+    "f_total": 805
+  },
+  {
+    "sno": 954,
+    "roll_no": "6304854",
+    "name": "RUBI KUMARI",
+    "comm": "OBC",
+    "pwbd": "PwBD-3",
+    "w_total": 628,
+    "pt_marks": 176,
+    "f_total": 804
+  },
+  {
+    "sno": 955,
+    "roll_no": "8001862",
+    "name": "MD SHAHID RAZA KHAN",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 636,
+    "pt_marks": 150,
+    "f_total": 786
+  },
+  {
+    "sno": 956,
+    "roll_no": "0801578",
+    "name": "ISHA GUPTA",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 615,
+    "pt_marks": 154,
+    "f_total": 769
+  },
+  {
+    "sno": 957,
+    "roll_no": "0869957",
+    "name": "IRFAN AHMED LONE",
+    "comm": "",
+    "pwbd": "PwBD-5",
+    "w_total": 502,
+    "pt_marks": 175,
+    "f_total": 677
+  },
+  {
+    "sno": 958,
+    "roll_no": "6304051",
+    "name": "SUNITA",
+    "comm": "EWS",
+    "pwbd": "PwBD-5",
+    "w_total": 457,
+    "pt_marks": 174,
+    "f_total": 631
+  }
+]
